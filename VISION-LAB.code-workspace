@@ -1,0 +1,5 @@
+{
+  "folders": [{"path": "."}],
+  "settings": {"files.encoding": "utf8", "editor.tabSize": 2, "editor.wordWrap": "on"},
+  "launch": {"version": "0.2.0", "configurations": [{"name": "启动 VISION LAB", "type": "node", "request": "launch", "program": "${workspaceFolder}/server.cjs", "args": ["--open"], "console": "integratedTerminal", "skipFiles": ["<node_internals>/**"]}]}
+}

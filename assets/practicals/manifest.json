@@ -1,0 +1,2381 @@
+[
+  {
+    "number": 1,
+    "name": "上机一",
+    "reports": [
+      {
+        "id": "r01",
+        "name": "第一次实验.docx",
+        "group": 1,
+        "reference": false,
+        "source": "assets/references/第一次实验.docx",
+        "text": "assets/practicals/r01/report.txt",
+        "sha256": "57775bb3c7f1796465774b8bb09c8e591033ca7edec5e3aa507a84ebba9e44a1",
+        "images": [
+          {
+            "id": "r01-000",
+            "src": "assets/practicals/r01/000.png",
+            "width": 1239,
+            "height": 856,
+            "context": "创建环境",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r01-001",
+            "src": "assets/practicals/r01/001.png",
+            "width": 808,
+            "height": 520,
+            "context": "结构",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r01-002",
+            "src": "assets/practicals/r01/002.png",
+            "width": 1252,
+            "height": 1264,
+            "context": "1.环境功能检查",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r01-003",
+            "src": "assets/practicals/r01/003.png",
+            "width": 1228,
+            "height": 465,
+            "context": "1.环境功能检查",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r01-004",
+            "src": "assets/practicals/r01/004.png",
+            "width": 1216,
+            "height": 1305,
+            "context": "2.读取、显示和保存图像",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r01-005",
+            "src": "assets/practicals/r01/005.png",
+            "width": 895,
+            "height": 583,
+            "context": "2.读取、显示和保存图像",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r01-006",
+            "src": "assets/practicals/r01/006.png",
+            "width": 817,
+            "height": 562,
+            "context": "2.读取、显示和保存图像",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r01-007",
+            "src": "assets/practicals/r01/007.png",
+            "width": 1180,
+            "height": 601,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r01-008",
+            "src": "assets/practicals/r01/008.png",
+            "width": 1198,
+            "height": 603,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r01-009",
+            "src": "assets/practicals/r01/009.png",
+            "width": 1179,
+            "height": 616,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image10.png"
+          },
+          {
+            "id": "r01-010",
+            "src": "assets/practicals/r01/010.png",
+            "width": 1201,
+            "height": 627,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image11.png"
+          },
+          {
+            "id": "r01-011",
+            "src": "assets/practicals/r01/011.png",
+            "width": 1200,
+            "height": 604,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r01-012",
+            "src": "assets/practicals/r01/012.png",
+            "width": 1189,
+            "height": 601,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r01-013",
+            "src": "assets/practicals/r01/013.png",
+            "width": 1177,
+            "height": 615,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r01-014",
+            "src": "assets/practicals/r01/014.png",
+            "width": 1234,
+            "height": 609,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r01-015",
+            "src": "assets/practicals/r01/015.png",
+            "width": 1213,
+            "height": 633,
+            "context": "3.像素、ROI、通道和缩放",
+            "original": "word/media/image16.png"
+          },
+          {
+            "id": "r01-016",
+            "src": "assets/practicals/r01/016.png",
+            "width": 970,
+            "height": 598,
+            "context": "4.比较 OpenCV 和 Matplotlib 的图像显示",
+            "original": "word/media/image17.png"
+          },
+          {
+            "id": "r01-017",
+            "src": "assets/practicals/r01/017.png",
+            "width": 2002,
+            "height": 801,
+            "context": "4.比较 OpenCV 和 Matplotlib 的图像显示",
+            "original": "word/media/image18.png"
+          },
+          {
+            "id": "r01-018",
+            "src": "assets/practicals/r01/018.png",
+            "width": 1033,
+            "height": 144,
+            "context": "4.比较 OpenCV 和 Matplotlib 的图像显示",
+            "original": "word/media/image19.png"
+          },
+          {
+            "id": "r01-019",
+            "src": "assets/practicals/r01/019.png",
+            "width": 823,
+            "height": 1000,
+            "context": "结果文件",
+            "original": "word/media/image20.png"
+          },
+          {
+            "id": "r01-020",
+            "src": "assets/practicals/r01/020.png",
+            "width": 816,
+            "height": 780,
+            "context": "结构",
+            "original": "word/media/image21.png"
+          },
+          {
+            "id": "r01-021",
+            "src": "assets/practicals/r01/021.png",
+            "width": 985,
+            "height": 516,
+            "context": "1.彩色图像转灰度图像",
+            "original": "word/media/image22.png"
+          },
+          {
+            "id": "r01-022",
+            "src": "assets/practicals/r01/022.png",
+            "width": 1185,
+            "height": 1191,
+            "context": "1.彩色图像转灰度图像",
+            "original": "word/media/image23.png"
+          },
+          {
+            "id": "r01-023",
+            "src": "assets/practicals/r01/023.png",
+            "width": 1000,
+            "height": 519,
+            "context": "1.彩色图像转灰度图像",
+            "original": "word/media/image24.png"
+          },
+          {
+            "id": "r01-024",
+            "src": "assets/practicals/r01/024.png",
+            "width": 1789,
+            "height": 1198,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image25.png"
+          },
+          {
+            "id": "r01-025",
+            "src": "assets/practicals/r01/025.png",
+            "width": 1794,
+            "height": 1194,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image26.png"
+          },
+          {
+            "id": "r01-026",
+            "src": "assets/practicals/r01/026.png",
+            "width": 1795,
+            "height": 1192,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image27.png"
+          },
+          {
+            "id": "r01-027",
+            "src": "assets/practicals/r01/027.png",
+            "width": 1783,
+            "height": 1186,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image28.png"
+          },
+          {
+            "id": "r01-028",
+            "src": "assets/practicals/r01/028.png",
+            "width": 1792,
+            "height": 1191,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image29.png"
+          },
+          {
+            "id": "r01-029",
+            "src": "assets/practicals/r01/029.png",
+            "width": 1783,
+            "height": 1192,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image30.png"
+          },
+          {
+            "id": "r01-030",
+            "src": "assets/practicals/r01/030.png",
+            "width": 1018,
+            "height": 873,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image31.png"
+          },
+          {
+            "id": "r01-031",
+            "src": "assets/practicals/r01/031.png",
+            "width": 1090,
+            "height": 732,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image32.png"
+          },
+          {
+            "id": "r01-032",
+            "src": "assets/practicals/r01/032.png",
+            "width": 1071,
+            "height": 783,
+            "context": "2.反转、线性变换、对数变换和 gamma 变换",
+            "original": "word/media/image33.png"
+          },
+          {
+            "id": "r01-033",
+            "src": "assets/practicals/r01/033.png",
+            "width": 1771,
+            "height": 1183,
+            "context": "3.平移、旋转、镜像和缩放",
+            "original": "word/media/image34.png"
+          },
+          {
+            "id": "r01-034",
+            "src": "assets/practicals/r01/034.png",
+            "width": 1188,
+            "height": 1192,
+            "context": "3.平移、旋转、镜像和缩放",
+            "original": "word/media/image35.png"
+          },
+          {
+            "id": "r01-035",
+            "src": "assets/practicals/r01/035.png",
+            "width": 1183,
+            "height": 1192,
+            "context": "3.平移、旋转、镜像和缩放",
+            "original": "word/media/image36.png"
+          },
+          {
+            "id": "r01-036",
+            "src": "assets/practicals/r01/036.png",
+            "width": 1786,
+            "height": 640,
+            "context": "3.平移、旋转、镜像和缩放",
+            "original": "word/media/image37.png"
+          },
+          {
+            "id": "r01-037",
+            "src": "assets/practicals/r01/037.png",
+            "width": 1138,
+            "height": 1360,
+            "context": "3.平移、旋转、镜像和缩放",
+            "original": "word/media/image38.png"
+          },
+          {
+            "id": "r01-038",
+            "src": "assets/practicals/r01/038.png",
+            "width": 1201,
+            "height": 1416,
+            "context": "4.单独要求的仿射变换",
+            "original": "word/media/image39.png"
+          },
+          {
+            "id": "r01-039",
+            "src": "assets/practicals/r01/039.png",
+            "width": 1731,
+            "height": 1096,
+            "context": "5.不同分辨率图像融合",
+            "original": "word/media/image40.png"
+          },
+          {
+            "id": "r01-040",
+            "src": "assets/practicals/r01/040.png",
+            "width": 1089,
+            "height": 652,
+            "context": "5.不同分辨率图像融合",
+            "original": "word/media/image41.png"
+          },
+          {
+            "id": "r01-041",
+            "src": "assets/practicals/r01/041.png",
+            "width": 820,
+            "height": 1242,
+            "context": "结果文件",
+            "original": "word/media/image42.png"
+          }
+        ],
+        "paragraphs": [
+          "创建环境",
+          "实验一",
+          "结构",
+          "1.环境功能检查",
+          "2.读取、显示和保存图像",
+          "3.像素、ROI、通道和缩放",
+          "4.比较 OpenCV 和 Matplotlib 的图像显示",
+          "结果文件",
+          "实验二",
+          "结构",
+          "1.彩色图像转灰度图像",
+          "2.反转、线性变换、对数变换和 gamma 变换",
+          "3.平移、旋转、镜像和缩放",
+          "4.单独要求的仿射变换",
+          "5.不同分辨率图像融合",
+          "结果文件"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机1.pdf"
+  },
+  {
+    "number": 2,
+    "name": "上机二",
+    "reports": [
+      {
+        "id": "r02",
+        "name": "上机实验二.1.docx",
+        "group": 2,
+        "reference": false,
+        "source": "assets/references/上机实验二.1.docx",
+        "text": "assets/practicals/r02/report.txt",
+        "sha256": "fff142c729135b58d575da5aad6c5ec7b5df2cc053fb0ecf165e83e6899fbc44",
+        "images": [
+          {
+            "id": "r02-000",
+            "src": "assets/practicals/r02/000.png",
+            "width": 1252,
+            "height": 1414,
+            "context": "1.2D卷积",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r02-001",
+            "src": "assets/practicals/r02/001.png",
+            "width": 1059,
+            "height": 100,
+            "context": "1.2D卷积",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r02-002",
+            "src": "assets/practicals/r02/002.png",
+            "width": 1897,
+            "height": 1515,
+            "context": "2.1平均滤波",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r02-003",
+            "src": "assets/practicals/r02/003.png",
+            "width": 1266,
+            "height": 1158,
+            "context": "2.2高斯滤波",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r02-004",
+            "src": "assets/practicals/r02/004.png",
+            "width": 1207,
+            "height": 381,
+            "context": "2.3中值滤波",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r02-005",
+            "src": "assets/practicals/r02/005.png",
+            "width": 1467,
+            "height": 801,
+            "context": "3.1Roberts 算子",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r02-006",
+            "src": "assets/practicals/r02/006.png",
+            "width": 1512,
+            "height": 747,
+            "context": "3.2Prewitt 算子",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r02-007",
+            "src": "assets/practicals/r02/007.png",
+            "width": 1492,
+            "height": 1522,
+            "context": "3.3Sobel 算子",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r02-008",
+            "src": "assets/practicals/r02/008.png",
+            "width": 1459,
+            "height": 1521,
+            "context": "3.4Laplacian 算子",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r02-009",
+            "src": "assets/practicals/r02/009.png",
+            "width": 1794,
+            "height": 1284,
+            "context": "4.四种边缘检测算法对比总结",
+            "original": "word/media/image10.png"
+          },
+          {
+            "id": "r02-010",
+            "src": "assets/practicals/r02/010.png",
+            "width": 1078,
+            "height": 78,
+            "context": "4.四种边缘检测算法对比总结",
+            "original": "word/media/image11.png"
+          },
+          {
+            "id": "r02-011",
+            "src": "assets/practicals/r02/011.png",
+            "width": 163,
+            "height": 186,
+            "context": "1. 用 Python 实现 SIFT",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r02-012",
+            "src": "assets/practicals/r02/012.png",
+            "width": 1317,
+            "height": 1101,
+            "context": "1. 用 Python 实现 SIFT",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r02-013",
+            "src": "assets/practicals/r02/013.png",
+            "width": 1053,
+            "height": 1335,
+            "context": "2. SIFT 特征点匹配",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r02-014",
+            "src": "assets/practicals/r02/014.png",
+            "width": 997,
+            "height": 919,
+            "context": "2. SIFT 特征点匹配",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r02-015",
+            "src": "assets/practicals/r02/015.png",
+            "width": 1006,
+            "height": 787,
+            "context": "2. SIFT 特征点匹配",
+            "original": "word/media/image16.png"
+          },
+          {
+            "id": "r02-016",
+            "src": "assets/practicals/r02/016.png",
+            "width": 961,
+            "height": 777,
+            "context": "2. SIFT 特征点匹配",
+            "original": "word/media/image17.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习1",
+          "1.2D卷积",
+          "2.1平均滤波",
+          "2.2高斯滤波",
+          "2.3中值滤波",
+          "3.1Roberts 算子",
+          "3.2Prewitt 算子",
+          "3.3Sobel 算子",
+          "3.4Laplacian 算子",
+          "4.四种边缘检测算法对比总结",
+          "上机练习2",
+          "1. 用 Python 实现 SIFT",
+          "2. SIFT 特征点匹配"
+        ]
+      },
+      {
+        "id": "r03",
+        "name": "上机实验二.2.docx",
+        "group": 2,
+        "reference": false,
+        "source": "assets/references/上机实验二.2.docx",
+        "text": "assets/practicals/r03/report.txt",
+        "sha256": "3d62e0c07b2713fa4935d09350603a87d8548a1267938648e5f83b70c580e348",
+        "images": [
+          {
+            "id": "r03-000",
+            "src": "assets/practicals/r03/000.png",
+            "width": 1278,
+            "height": 1434,
+            "context": "2.编程代码",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r03-001",
+            "src": "assets/practicals/r03/001.png",
+            "width": 1171,
+            "height": 1351,
+            "context": "4.运行结果（下一页）",
+            "original": "word/media/image2.png"
+          }
+        ],
+        "paragraphs": [
+          "基于SIFT特征匹配的图像拼接",
+          "1.技术原理",
+          "两幅图像之间存在重叠区域，只要找到重叠区域中一一对应的特征点，就能估算出两幅图之间的几何变换关系，进而把其中一幅图变换到另一幅图的坐标系下，拼成一张全景图。整体分为特征提取、特征匹配、几何变换估计、图像变换与合成四大阶段。",
+          "2.编程代码",
+          "3.具体实现流程",
+          "（1）读取图像",
+          "用 cv2.imread('in1.png') 和 cv2.imread('in2.png') 读入两张有重叠区域的彩色图像（OpenCV 读取为 BGR 顺序）。",
+          "（2）灰度化",
+          "cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) 将图像转为灰度图。SIFT 只分析图像的亮度（灰度）信息来提取特征，颜色不参与计算，灰度化可以降低计算量。",
+          "（3）SIFT 关键点检测与描述子提取（核心）",
+          "对应课上讲的SIFT算法四步：①尺度空间极值检测：构建高斯金字塔，将相邻尺度的高斯图像相减得到高斯差分图像，在不同尺度上寻找局部极值点作为候选关键点，使特征具有尺度不变性；②关键点精确定位：剔除低对比度点和边缘响应点，得到稳定关键点；③方向匹配：统计关键点邻域内像素的梯度方向直方图，为每个关键点指定主方向，使特征具有旋转不变性；④生成描述子：将关键点邻域划分为 4×4 个子区域，每个子区域统计 8 个方向的梯度直方图，拼接成 4×4×8=128 维的描述子向量，用于后续匹配。",
+          "sift = cv2.SIFT_create()、kp1, des1 = sift.detectAndCompute(gray1, None)，得到两图的关键点列表 kp（含位置、尺度、方向）和对应的 128 维描述子 des。",
+          "（4）特征匹配（暴力匹配）",
+          "bf = cv2.BFMatcher(cv2.NORM_L2)、bf.knnMatch(des1, des2, k=2)：对左图的每个特征点，用欧氏距离在右图中寻找最近和次近的两个候选匹配。欧氏距离越小，两个描述子越相似，越可能是真正的对应点。",
+          "（5）比值检验",
+          "good = [m for m, n in matches if m.distance < 0.75 * n.distance]：比较最近邻距离与次近邻距离的比值，若最近邻明显优于次近邻（比值 < 0.75），说明这个匹配是 \"独一无二\" 的，予以保留；若两个候选差不多，说明匹配不可靠，予以剔除。这一步能过滤掉大量误匹配。",
+          "（6）RANSAC 估计单应矩阵",
+          "cv2.findHomography(pts2, pts1, cv2.RANSAC, 5.0)：单应矩阵 H 是 3×3 矩阵，将右图像素坐标映射到左图坐标系。RANSAC 的原理是：反复随机抽取少量匹配点对估计 H，统计满足该 H 的 \"内点\" 数量，迭代多次后保留内点最多的模型，同时把不符合模型的匹配点视为误匹配剔除。阈值 5.0 表示允许的投影误差（像素）。",
+          "（7）计算拼接画布大小",
+          "将右图四个角点用 cv2.perspectiveTransform 按 H 变换到左图坐标系，与左图四个角点合并，求所有角点的最小 / 最大坐标 (xmin, ymin, xmax, ymax)，得到全景画布的尺寸，并计算平移量 t = [-xmin, -ymin]（防止变换后出现负坐标）。",
+          "（8）透视变换",
+          "cv2.warpPerspective(img2, H_translate.dot(H), (w, h))：把右图按单应矩阵（叠加平移）透视变换到全景画布上，即把右图 \"放正\" 到与左图相同的坐标系中。",
+          "（9）拼接融合",
+          "result[t[1]:t[1]+h1, t[0]:t[0]+w1] = img1：把左图直接贴入画布的对应位置，得到完整的全景图。本实现采用直接覆盖方式处理重叠区域；若要消除接缝，可对重叠区做加权平均融合。",
+          "（10）输出结果",
+          "cv2.imwrite('result_2_3_panorama.png', result) 保存拼接全景图并显示。",
+          "4.运行结果（下一页）"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机2.pdf"
+  },
+  {
+    "number": 3,
+    "name": "上机三",
+    "reports": [
+      {
+        "id": "r04",
+        "name": "上机三.docx",
+        "group": 3,
+        "reference": false,
+        "source": "assets/references/上机三.docx",
+        "text": "assets/practicals/r04/report.txt",
+        "sha256": "a3f2ab269ea5e5698bf9c6651804e9dc8a199403d85ef47f3b859d221422b414",
+        "images": [
+          {
+            "id": "r04-000",
+            "src": "assets/practicals/r04/000.png",
+            "width": 1258,
+            "height": 1152,
+            "context": "上机练习1",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r04-001",
+            "src": "assets/practicals/r04/001.png",
+            "width": 2538,
+            "height": 1093,
+            "context": "上机练习1",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r04-002",
+            "src": "assets/practicals/r04/002.png",
+            "width": 640,
+            "height": 877,
+            "context": "上机练习1",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r04-003",
+            "src": "assets/practicals/r04/003.png",
+            "width": 1236,
+            "height": 976,
+            "context": "上机练习1",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r04-004",
+            "src": "assets/practicals/r04/004.png",
+            "width": 1371,
+            "height": 561,
+            "context": "上机练习2",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r04-005",
+            "src": "assets/practicals/r04/005.png",
+            "width": 1375,
+            "height": 757,
+            "context": "上机练习2",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r04-006",
+            "src": "assets/practicals/r04/006.png",
+            "width": 1002,
+            "height": 973,
+            "context": "上机练习2",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r04-007",
+            "src": "assets/practicals/r04/007.png",
+            "width": 853,
+            "height": 697,
+            "context": "上机练习2",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r04-008",
+            "src": "assets/practicals/r04/008.png",
+            "width": 1210,
+            "height": 1288,
+            "context": "上机练习2",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r04-009",
+            "src": "assets/practicals/r04/009.png",
+            "width": 1230,
+            "height": 1324,
+            "context": "上机练习2",
+            "original": "word/media/image10.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习1",
+          "上机练习2"
+        ]
+      },
+      {
+        "id": "r05",
+        "name": "上机三（1）.docx",
+        "group": 3,
+        "reference": false,
+        "source": "assets/references/上机三（1）.docx",
+        "text": "assets/practicals/r05/report.txt",
+        "sha256": "f3d061936e2ddaab9458ae3b4a5a6b78dde66f1f640169e66534951040826027",
+        "images": [
+          {
+            "id": "r05-000",
+            "src": "assets/practicals/r05/000.png",
+            "width": 1245,
+            "height": 273,
+            "context": "上机练习1（2）",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r05-001",
+            "src": "assets/practicals/r05/001.png",
+            "width": 1237,
+            "height": 213,
+            "context": "上机练习1（2）",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r05-002",
+            "src": "assets/practicals/r05/002.png",
+            "width": 1287,
+            "height": 415,
+            "context": "上机练习2（2）",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r05-003",
+            "src": "assets/practicals/r05/003.png",
+            "width": 1173,
+            "height": 244,
+            "context": "上机练习2（2）",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r05-004",
+            "src": "assets/practicals/r05/004.png",
+            "width": 783,
+            "height": 157,
+            "context": "上机练习2（2）",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r05-005",
+            "src": "assets/practicals/r05/005.png",
+            "width": 1983,
+            "height": 1023,
+            "context": "上机练习2（2）",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r05-006",
+            "src": "assets/practicals/r05/006.png",
+            "width": 700,
+            "height": 703,
+            "context": "上机练习2（2）",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r05-007",
+            "src": "assets/practicals/r05/007.png",
+            "width": 396,
+            "height": 361,
+            "context": "上机练习2（2）",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r05-008",
+            "src": "assets/practicals/r05/008.png",
+            "width": 1245,
+            "height": 327,
+            "context": "上机练习3",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r05-009",
+            "src": "assets/practicals/r05/009.png",
+            "width": 1804,
+            "height": 1380,
+            "context": "自己图片识别",
+            "original": "word/media/image10.png"
+          },
+          {
+            "id": "r05-010",
+            "src": "assets/practicals/r05/010.png",
+            "width": 1512,
+            "height": 1330,
+            "context": "自己图片识别",
+            "original": "word/media/image11.png"
+          },
+          {
+            "id": "r05-011",
+            "src": "assets/practicals/r05/011.png",
+            "width": 1735,
+            "height": 1372,
+            "context": "示例图片识别",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r05-012",
+            "src": "assets/practicals/r05/012.png",
+            "width": 1662,
+            "height": 1372,
+            "context": "示例图片识别",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r05-013",
+            "src": "assets/practicals/r05/013.png",
+            "width": 685,
+            "height": 567,
+            "context": "实验结果",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r05-014",
+            "src": "assets/practicals/r05/014.png",
+            "width": 1287,
+            "height": 1330,
+            "context": "实验结果",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r05-015",
+            "src": "assets/practicals/r05/015.png",
+            "width": 1155,
+            "height": 1282,
+            "context": "实验结果",
+            "original": "word/media/image16.png"
+          },
+          {
+            "id": "r05-016",
+            "src": "assets/practicals/r05/016.png",
+            "width": 1141,
+            "height": 724,
+            "context": "实验结果",
+            "original": "word/media/image17.png"
+          },
+          {
+            "id": "r05-017",
+            "src": "assets/practicals/r05/017.png",
+            "width": 1158,
+            "height": 780,
+            "context": "实验结果",
+            "original": "word/media/image18.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习1（2）",
+          "上机练习2（2）",
+          "实验现象：",
+          "1.准确率：修改后低0.64个百分点。单次运行存在随机初始化差异，但结合验证集全程走势，加层确实未提升（5轮内）。",
+          "2.收敛速度：第1轮修改后略快（93.51% vs 93.00%），第2轮起原网络反超；两者都在第3轮接近98%，收敛速度基本相当，但原网络最终收敛到更高。",
+          "3.训练开销与参数：参数量6.2 万→11.4万（Flatten 400→800 导致全连接层参数大幅增加），每轮耗时+40%~60%。训练5轮约35秒vs 20秒。",
+          "实验结论：",
+          "加层使参数翻倍、训练变慢，5轮内最终准确率从98.56% 降至97.92%，未观察到提升；可能原因：MNIST 上原结构已接近容量上限，更多参数在5轮内未充分拟合，需更多轮次或调参验证。（单次运行含随机性，以上为单次结果）",
+          "上机练习3",
+          "自己图片识别",
+          "示例图片识别",
+          "实验结果"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机3.pdf"
+  },
+  {
+    "number": 4,
+    "name": "上机四",
+    "reports": [
+      {
+        "id": "r06",
+        "name": "上机4.docx",
+        "group": 4,
+        "reference": false,
+        "source": "assets/references/上机4.docx",
+        "text": "assets/practicals/r06/report.txt",
+        "sha256": "ed7b5b14f92d1089fcb557c801f2fe80a718f95d668d96d0c46509c076c734e3",
+        "images": [
+          {
+            "id": "r06-000",
+            "src": "assets/practicals/r06/000.png",
+            "width": 669,
+            "height": 462,
+            "context": "radius=4",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r06-001",
+            "src": "assets/practicals/r06/001.png",
+            "width": 657,
+            "height": 487,
+            "context": "radius=4",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r06-002",
+            "src": "assets/practicals/r06/002.png",
+            "width": 675,
+            "height": 480,
+            "context": "radius=2",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r06-003",
+            "src": "assets/practicals/r06/003.png",
+            "width": 696,
+            "height": 474,
+            "context": "radius=6",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r06-004",
+            "src": "assets/practicals/r06/004.png",
+            "width": 657,
+            "height": 481,
+            "context": "X = np.array([[1, 2], [1.5, 1.8], [5, 8], [8, 8], [1, 0.6], [9, 11], [8, 2], [10, 2], [9, 3], [5, 5]])",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r06-005",
+            "src": "assets/practicals/r06/005.png",
+            "width": 697,
+            "height": 478,
+            "context": "X = np.array([[1, 2], [1.5, 1.8], [5, 8], [8, 8], [1, 0.6], [9, 11], [8, 2], [10, 2], [9, 3], [5, 5]])",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r06-006",
+            "src": "assets/practicals/r06/006.png",
+            "width": 661,
+            "height": 456,
+            "context": "上机练习2",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r06-007",
+            "src": "assets/practicals/r06/007.png",
+            "width": 504,
+            "height": 438,
+            "context": "0.3：",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r06-008",
+            "src": "assets/practicals/r06/008.png",
+            "width": 597,
+            "height": 433,
+            "context": "1.0：",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r06-009",
+            "src": "assets/practicals/r06/009.png",
+            "width": 564,
+            "height": 420,
+            "context": "2：",
+            "original": "word/media/image10.png"
+          },
+          {
+            "id": "r06-010",
+            "src": "assets/practicals/r06/010.png",
+            "width": 516,
+            "height": 429,
+            "context": "5：",
+            "original": "word/media/image11.png"
+          },
+          {
+            "id": "r06-011",
+            "src": "assets/practicals/r06/011.png",
+            "width": 1705,
+            "height": 306,
+            "context": "上机练习3",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r06-012",
+            "src": "assets/practicals/r06/012.png",
+            "width": 970,
+            "height": 964,
+            "context": "K200",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r06-013",
+            "src": "assets/practicals/r06/013.png",
+            "width": 954,
+            "height": 958,
+            "context": "K1000",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r06-014",
+            "src": "assets/practicals/r06/014.png",
+            "width": 958,
+            "height": 958,
+            "context": "M5（空间距离权重小 → 超像素更贴合颜色边界，形状不规则）",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r06-015",
+            "src": "assets/practicals/r06/015.png",
+            "width": 738,
+            "height": 724,
+            "context": "查看迭代过程",
+            "original": "word/media/image16.png"
+          },
+          {
+            "id": "r06-016",
+            "src": "assets/practicals/r06/016.png",
+            "width": 180,
+            "height": 181,
+            "context": "选做：",
+            "original": "word/media/image17.png"
+          },
+          {
+            "id": "r06-017",
+            "src": "assets/practicals/r06/017.png",
+            "width": 1693,
+            "height": 213,
+            "context": "选做：",
+            "original": "word/media/image18.png"
+          },
+          {
+            "id": "r06-018",
+            "src": "assets/practicals/r06/018.png",
+            "width": 751,
+            "height": 949,
+            "context": "选做：",
+            "original": "word/media/image19.png"
+          },
+          {
+            "id": "r06-019",
+            "src": "assets/practicals/r06/019.png",
+            "width": 777,
+            "height": 1000,
+            "context": "上机练习4",
+            "original": "word/media/image20.png"
+          },
+          {
+            "id": "r06-020",
+            "src": "assets/practicals/r06/020.png",
+            "width": 790,
+            "height": 955,
+            "context": "上机练习4",
+            "original": "word/media/image21.png"
+          },
+          {
+            "id": "r06-021",
+            "src": "assets/practicals/r06/021.png",
+            "width": 762,
+            "height": 952,
+            "context": "上机练习4",
+            "original": "word/media/image22.png"
+          },
+          {
+            "id": "r06-022",
+            "src": "assets/practicals/r06/022.png",
+            "width": 738,
+            "height": 853,
+            "context": "上机练习4",
+            "original": "word/media/image23.png"
+          },
+          {
+            "id": "r06-023",
+            "src": "assets/practicals/r06/023.png",
+            "width": 759,
+            "height": 1017,
+            "context": "上机练习4",
+            "original": "word/media/image24.png"
+          },
+          {
+            "id": "r06-024",
+            "src": "assets/practicals/r06/024.png",
+            "width": 667,
+            "height": 796,
+            "context": "上机练习4",
+            "original": "word/media/image25.png"
+          },
+          {
+            "id": "r06-025",
+            "src": "assets/practicals/r06/025.png",
+            "width": 780,
+            "height": 1102,
+            "context": "上机练习4",
+            "original": "word/media/image26.png"
+          },
+          {
+            "id": "r06-026",
+            "src": "assets/practicals/r06/026.png",
+            "width": 750,
+            "height": 900,
+            "context": "上机练习4",
+            "original": "word/media/image27.png"
+          },
+          {
+            "id": "r06-027",
+            "src": "assets/practicals/r06/027.png",
+            "width": 744,
+            "height": 1009,
+            "context": "上机练习4",
+            "original": "word/media/image28.png"
+          },
+          {
+            "id": "r06-028",
+            "src": "assets/practicals/r06/028.png",
+            "width": 747,
+            "height": 870,
+            "context": "上机练习4",
+            "original": "word/media/image29.png"
+          },
+          {
+            "id": "r06-029",
+            "src": "assets/practicals/r06/029.png",
+            "width": 735,
+            "height": 1015,
+            "context": "改sigma",
+            "original": "word/media/image30.png"
+          },
+          {
+            "id": "r06-030",
+            "src": "assets/practicals/r06/030.png",
+            "width": 771,
+            "height": 958,
+            "context": "改sigma",
+            "original": "word/media/image31.png"
+          },
+          {
+            "id": "r06-031",
+            "src": "assets/practicals/r06/031.png",
+            "width": 781,
+            "height": 955,
+            "context": "改sigma",
+            "original": "word/media/image32.png"
+          },
+          {
+            "id": "r06-032",
+            "src": "assets/practicals/r06/032.png",
+            "width": 759,
+            "height": 852,
+            "context": "改sigma",
+            "original": "word/media/image33.png"
+          },
+          {
+            "id": "r06-033",
+            "src": "assets/practicals/r06/033.png",
+            "width": 751,
+            "height": 1009,
+            "context": "改sigma",
+            "original": "word/media/image34.png"
+          },
+          {
+            "id": "r06-034",
+            "src": "assets/practicals/r06/034.png",
+            "width": 672,
+            "height": 816,
+            "context": "改sigma",
+            "original": "word/media/image35.png"
+          },
+          {
+            "id": "r06-035",
+            "src": "assets/practicals/r06/035.png",
+            "width": 757,
+            "height": 1102,
+            "context": "改sigma",
+            "original": "word/media/image36.png"
+          },
+          {
+            "id": "r06-036",
+            "src": "assets/practicals/r06/036.png",
+            "width": 748,
+            "height": 918,
+            "context": "改sigma",
+            "original": "word/media/image37.png"
+          },
+          {
+            "id": "r06-037",
+            "src": "assets/practicals/r06/037.png",
+            "width": 751,
+            "height": 1011,
+            "context": "改sigma",
+            "original": "word/media/image38.png"
+          },
+          {
+            "id": "r06-038",
+            "src": "assets/practicals/r06/038.png",
+            "width": 736,
+            "height": 858,
+            "context": "改sigma",
+            "original": "word/media/image39.png"
+          },
+          {
+            "id": "r06-039",
+            "src": "assets/practicals/r06/039.png",
+            "width": 739,
+            "height": 999,
+            "context": "改双阈值",
+            "original": "word/media/image40.png"
+          },
+          {
+            "id": "r06-040",
+            "src": "assets/practicals/r06/040.png",
+            "width": 768,
+            "height": 964,
+            "context": "改双阈值",
+            "original": "word/media/image41.png"
+          },
+          {
+            "id": "r06-041",
+            "src": "assets/practicals/r06/041.png",
+            "width": 766,
+            "height": 946,
+            "context": "改双阈值",
+            "original": "word/media/image42.png"
+          },
+          {
+            "id": "r06-042",
+            "src": "assets/practicals/r06/042.png",
+            "width": 747,
+            "height": 850,
+            "context": "改双阈值",
+            "original": "word/media/image43.png"
+          },
+          {
+            "id": "r06-043",
+            "src": "assets/practicals/r06/043.png",
+            "width": 744,
+            "height": 1036,
+            "context": "改双阈值",
+            "original": "word/media/image44.png"
+          },
+          {
+            "id": "r06-044",
+            "src": "assets/practicals/r06/044.png",
+            "width": 682,
+            "height": 802,
+            "context": "改双阈值",
+            "original": "word/media/image45.png"
+          },
+          {
+            "id": "r06-045",
+            "src": "assets/practicals/r06/045.png",
+            "width": 750,
+            "height": 1110,
+            "context": "改双阈值",
+            "original": "word/media/image46.png"
+          },
+          {
+            "id": "r06-046",
+            "src": "assets/practicals/r06/046.png",
+            "width": 766,
+            "height": 904,
+            "context": "改双阈值",
+            "original": "word/media/image47.png"
+          },
+          {
+            "id": "r06-047",
+            "src": "assets/practicals/r06/047.png",
+            "width": 751,
+            "height": 1005,
+            "context": "改双阈值",
+            "original": "word/media/image48.png"
+          },
+          {
+            "id": "r06-048",
+            "src": "assets/practicals/r06/048.png",
+            "width": 754,
+            "height": 856,
+            "context": "改双阈值",
+            "original": "word/media/image49.png"
+          },
+          {
+            "id": "r06-049",
+            "src": "assets/practicals/r06/049.png",
+            "width": 751,
+            "height": 1015,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image50.png"
+          },
+          {
+            "id": "r06-050",
+            "src": "assets/practicals/r06/050.png",
+            "width": 756,
+            "height": 955,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image51.png"
+          },
+          {
+            "id": "r06-051",
+            "src": "assets/practicals/r06/051.png",
+            "width": 744,
+            "height": 946,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image52.png"
+          },
+          {
+            "id": "r06-052",
+            "src": "assets/practicals/r06/052.png",
+            "width": 757,
+            "height": 829,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image53.png"
+          },
+          {
+            "id": "r06-053",
+            "src": "assets/practicals/r06/053.png",
+            "width": 748,
+            "height": 1042,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image54.png"
+          },
+          {
+            "id": "r06-054",
+            "src": "assets/practicals/r06/054.png",
+            "width": 643,
+            "height": 823,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image55.png"
+          },
+          {
+            "id": "r06-055",
+            "src": "assets/practicals/r06/055.png",
+            "width": 742,
+            "height": 1095,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image56.png"
+          },
+          {
+            "id": "r06-056",
+            "src": "assets/practicals/r06/056.png",
+            "width": 729,
+            "height": 906,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image57.png"
+          },
+          {
+            "id": "r06-057",
+            "src": "assets/practicals/r06/057.png",
+            "width": 735,
+            "height": 1006,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image58.png"
+          },
+          {
+            "id": "r06-058",
+            "src": "assets/practicals/r06/058.png",
+            "width": 748,
+            "height": 853,
+            "context": "换输入图（color.jpg）",
+            "original": "word/media/image59.png"
+          },
+          {
+            "id": "r06-059",
+            "src": "assets/practicals/r06/059.png",
+            "width": 594,
+            "height": 367,
+            "context": "上机练习5",
+            "original": "word/media/image60.png"
+          },
+          {
+            "id": "r06-060",
+            "src": "assets/practicals/r06/060.png",
+            "width": 621,
+            "height": 277,
+            "context": "改strides(strides=(2,2))",
+            "original": "word/media/image61.png"
+          },
+          {
+            "id": "r06-061",
+            "src": "assets/practicals/r06/061.png",
+            "width": 601,
+            "height": 306,
+            "context": "改kernel_size  （1，1）改成（2，2）",
+            "original": "word/media/image62.png"
+          },
+          {
+            "id": "r06-062",
+            "src": "assets/practicals/r06/062.png",
+            "width": 585,
+            "height": 306,
+            "context": "改权重  1改成2",
+            "original": "word/media/image63.png"
+          },
+          {
+            "id": "r06-063",
+            "src": "assets/practicals/r06/063.png",
+            "width": 1237,
+            "height": 148,
+            "context": "上机练习6",
+            "original": "word/media/image64.png"
+          },
+          {
+            "id": "r06-064",
+            "src": "assets/practicals/r06/064.png",
+            "width": 598,
+            "height": 427,
+            "context": "上机练习6",
+            "original": "word/media/image65.png"
+          },
+          {
+            "id": "r06-065",
+            "src": "assets/practicals/r06/065.png",
+            "width": 1413,
+            "height": 949,
+            "context": "上机练习6",
+            "original": "word/media/image66.png"
+          },
+          {
+            "id": "r06-066",
+            "src": "assets/practicals/r06/066.png",
+            "width": 1423,
+            "height": 952,
+            "context": "上机练习6",
+            "original": "word/media/image67.png"
+          },
+          {
+            "id": "r06-067",
+            "src": "assets/practicals/r06/067.png",
+            "width": 1786,
+            "height": 592,
+            "context": "上机练习6",
+            "original": "word/media/image68.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习1",
+          "radius=4",
+          "radius=2",
+          "radius=6",
+          "加一个新样本点：",
+          "X = np.array([[1, 2], [1.5, 1.8], [5, 8], [8, 8], [1, 0.6], [9, 11], [8, 2], [10, 2], [9, 3], [5, 5]])",
+          "思考题：",
+          "（1）变少（不同簇被合并）",
+          "（2）因为算法从每个点出发沿密度方向迭代到不动点，自然收敛到若干个模态点，数量由数据密度和带宽决定",
+          "（3）np.average 空列表报错；或中心点原地不动导致死循环",
+          "上机练习2",
+          "改cluster_std",
+          "0.3：",
+          "1.0：",
+          "改 bandwidth",
+          "2：",
+          "5：",
+          "思考题：",
+          "（1）MeanShift 基于密度估计，自动发现模态点",
+          "（2）重叠、可能被合并成 fewer 个簇",
+          "（3）MeanShift 找到的聚类中心（密度模态点），不是样本点",
+          "上机练习3",
+          "固定M看K：",
+          "K200",
+          "K1000",
+          "K 越大超像素越多、单个越小、细节越丰富。",
+          "固定K看M：",
+          "M40（空间距离权重大 → 超像素更紧凑、近似正方形）",
+          "M5（空间距离权重小 → 超像素更贴合颜色边界，形状不规则）",
+          "查看迭代过程",
+          "loop0 是粗略网格，随着迭代超像素边界逐步贴合物体轮廓",
+          "选做：",
+          "上机练习4",
+          "改sigma",
+          "sigma 小→保留更多细节和噪声；sigma 大→更平滑、边缘更粗但噪声少",
+          "改双阈值",
+          "阈值越低→边缘越多（含噪声）；阈值越高→边缘越少越干净",
+          "换输入图（color.jpg）",
+          "思考题：",
+          "（1）高斯核是低通滤波器，对高频噪声做加权平均，抑制孤立突变",
+          "（2）沿梯度方向只保留局部最大值，把粗边缘细化为单像素宽",
+          "（3）强边缘像素变少，弱边缘也少，最终保留的边缘更稀疏",
+          "上机练习5",
+          "改strides(strides=(2,2))",
+          "改kernel_size  （1，1）改成（2，2）",
+          "改权重  1改成2",
+          "思考题：",
+          "（1）公式 (H-1)×stride+kernel = (2-1)×3+1 = 4... 实际因为 padding 等原因输出为 6×6（stride=3 时步长放大）",
+          "（2）间隔变大（元素之间的 0 变多）",
+          "（3）普通卷积输出变小（valid padding），转置卷积输出变大（上采样）",
+          "上机练习6"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机4.pdf"
+  },
+  {
+    "number": 5,
+    "name": "上机五",
+    "reports": [
+      {
+        "id": "r07",
+        "name": "GitHub代码修改对照说明（供参考）.docx",
+        "group": 5,
+        "reference": true,
+        "source": "assets/references/GitHub代码修改对照说明（供参考）.docx",
+        "text": "assets/practicals/r07/report.txt",
+        "sha256": "b3e109426d2b9556b94016b01c4d2325d56ff07d132c28148c934fe69f717e28",
+        "images": [],
+        "paragraphs": [
+          "四个目标检测项目 GitHub 代码修改对照说明",
+          "逐项明细版：文件路径、代码行号、修改前后与新增文件",
+          "对照范围与说明",
+          "本说明以固定 GitHub commit 对应的原始副本作为“修改前”，以发的参考代码文件作为“修改后”。重点记录实际改动的源文件、关键代码行、课程新增代码文件。权重、数据集、推理图片和 checkpoint 属于运行材料，不作为算法源码修改。",
+          "项目",
+          "GitHub 原仓库",
+          "归档目录",
+          "Faster R-CNN",
+          "rbgirshick/py-faster-rcnn",
+          "py-faster-rcnn-master",
+          "Mask R-CNN",
+          "akTwelve/Mask_RCNN",
+          "Mask_RCNN-master",
+          "YOLO v3",
+          "ydixon/yolo_v3",
+          "yolo_v3-master",
+          "YOLO v1",
+          "willjhliang/yolo",
+          "05-YOLOv1",
+          "1. Faster R-CNN",
+          "原 GitHub 仓库是 Caffe 项目。归档保留原有 Caffe 文件，没有将其替换成 PyTorch 版本；新增的 PyTorch 教学实现位于 course_support/，属于独立教学迁移版。",
+          "新增文件与材料",
+          "新增路径",
+          "类型",
+          "具体内容",
+          "course_support/fasterrcnn_course.py",
+          "新增代码文件",
+          "MiniCoco 数据集读取；COCO bbox 转换；本地官方权重推理；一 batch 训练；checkpoint 保存和重载。",
+          "course_support/requirements.txt",
+          "新增依赖文件",
+          "声明 PyTorch、torchvision 等教学环境依赖。",
+          "course_support/data/README_教师提交版.txt",
+          "新增教学数据目录",
+          "完整 Mini COCO 图片和 COCO JSON 标注不随教师提交版提供；运行时由教师或学生自行准备，并通过 --images、--ann 参数传入。",
+          "course_support/weights/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth",
+          "预训练权重文件",
+          "torchvision Faster R-CNN ResNet50-FPN 官方 COCO 权重；不是源码文件。",
+          "课程训练 checkpoint（不随教师提交版提供）",
+          "训练产物",
+          "一 batch 训练后保存的 checkpoint；不是源码文件。",
+          "Mini COCO 数据读取代码",
+          "文件：course_support/fasterrcnn_course.py；新增类 MiniCoco，原材料定位为第 13—30 行。GitHub 原仓库没有该文件。",
+          "13: class MiniCoco(Dataset):14:     def __init__(self, images, ann, limit):15:         data=json.loads(Path(ann).read_text(encoding=\"utf8\")); self.root=Path(images)16:         grouped={image[\"id\"]:[] for image in data[\"images\"]}17:         for item in data[\"annotations\"]:18:             if not item.get(\"iscrowd\", 0): grouped.setdefault(item[\"image_id\"], []).append(item)19:         self.items=[(image, grouped.get(image[\"id\"], [])) for image in data[\"images\"][:limit]]20:     def __len__(self): return len(self.items)21:     def __getitem__(self, index):22:         image, annotations=self.items[index]; pil=Image.open(self.root/image[\"file_name\"]).convert(\"RGB\"); w,h=pil.size23:         boxes=[]; labels=[]24:         for item in annotations:25:             x,y,bw,bh=item[\"bbox\"]; x1=max(0,x); y1=max(0,y); x2=min(w,x+bw); y2=min(h,y+bh)26:             if x2>x1 and y2>y1 and 0 < item[\"category_id\"] < len(COCO): boxes.append([x1,y1,x2,y2]); labels.append(item[\"category_id\"])27:         target={\"boxes\":torch.tensor(boxes,dtype=torch.float32).reshape(-1,4), \"labels\":torch.tensor(labels,dtype=torch.int64), \"image_id\":torch.tensor([image[\"id\"]])}28:         return to_tensor(pil),target,image[\"file_name\"]29:30: def collate(batch): return tuple(zip(*batch))",
+          "具体修改内容：读取 COCO JSON 的 images 和 annotations；按 image_id 汇总标注；跳过 iscrowd 标注；将 [x,y,w,h] 转成 [x1,y1,x2,y2] 并裁剪到图像边界；删除宽高非正的无效框；空图像保留 (0,4) 的 boxes，不人为制造伪框。",
+          "官方权重加载函数",
+          "文件：course_support/fasterrcnn_course.py；函数：model(pretrained, local_weights=None)。新增函数，原仓库不存在。",
+          "def model(pretrained, local_weights=None):    net = fasterrcnn_resnet50_fpn(weights=None, weights_backbone=None)    if pretrained:        state = torch.load(local_weights, map_location=\"cpu\")        net.load_state_dict(state)    return net",
+          "作用：推理时从归档 course_support/weights 读取本地官方 COCO state_dict，不依赖 TORCH_HOME；训练验证分支使用随机初始化。注意：上传的旧对照稿同时把 MiniCoco 和 model() 都标为第 13 行，存在行号冲突，因此这里按函数名定位，不把第 13 行写成确定行号。最终行号需以交付脚本复核。",
+          "一 batch 训练、保存和重载",
+          "文件：course_support/fasterrcnn_course.py；train 分支，原材料记录约第 48—50 行。",
+          "48  losses = net(images, targets)    total = sum(losses.values())    opt.zero_grad()    total.backward()    opt.step()    torch.save(net.state_dict(), args.out)49  fresh = model(False).to(dev)    fresh.load_state_dict(torch.load(args.out, map_location=dev))50  if __name__ == \"__main__\":        main()",
+          "具体新增：汇总四项检测损失；反向传播并更新参数；保存 state_dict；重新构建模型并加载 checkpoint；比较训练模型与重载模型权重。实际验证记录中的重载最大差为 0。",
+          "命令行入口与设备选择",
+          "主入口参数位于原材料第 32—35 行附近：",
+          "32  def main():33      ap.add_argument(\"--images\", required=True)        ap.add_argument(\"--ann\", required=True)        ap.add_argument(\"--out\", default=\"course_checkpoint.pth\")        ap.add_argument(\"--limit\", type=int, default=2)        ap.add_argument(\"--threshold\", type=float, default=0.7)        ap.add_argument(\"--mode\", choices=[\"infer\", \"train\"], required=True)34      ds = MiniCoco(args.images, args.ann, args.limit)        dl = DataLoader(ds, batch_size=1, shuffle=False, collate_fn=collate)        dev = torch.device(\"cuda\" if torch.cuda.is_available() else \"cpu\")35      net = model(pretrained=args.mode == \"infer\").to(dev)36      if args.mode == \"infer\":37          net.eval()        # 后续执行检测并保存图片、JSON",
+          "其中 --mode=infer 走预训练权重推理；--mode=train 走随机初始化的一 batch 训练验证。--images 和 --ann 分别指定图片目录与 COCO JSON；--limit 控制参与演示的图片数量；--threshold 控制可视化检测分数阈值。",
+          "本次 PyTorch 教学迁移版一 batch 记录：四项损失均非零，总损失约 6.4115；参数最大变化约 0.005644；checkpoint 重载后的权重最大差为 0。该结果只证明最小训练链路可执行。",
+          "边界：这套代码验证的是 PyTorch 教学迁移版，不代表原 Caffe/pycaffe 项目已运行，也不代表模型收敛或已完成 mAP 评估。",
+          "2. Mask R-CNN",
+          "原文件修改清单",
+          "文件路径",
+          "定位位置",
+          "修改内容",
+          "mrcnn/model.py",
+          "load_image_gt()，约第 1273 行",
+          "np.bool 改为 np.bool_。",
+          "mrcnn/model.py",
+          "MaskRCNN.load_weights()，约第 2116—2120 行",
+          "普通权重加载分支改用 Keras 公开 load_weights；exclude 分支保留原逻辑。",
+          "mrcnn/utils.py",
+          "约第 533、551、571、574 行；另有 resize()，约第 898 行",
+          "np.bool 改为 np.bool_；resize() 中 bool mask 在高阶插值前转为 float32。",
+          "samples/balloon/balloon.py",
+          "np.bool 出现位置",
+          "改为 np.bool_。",
+          "samples/coco/coco.py",
+          "np.bool 出现位置",
+          "改为 np.bool_。",
+          "samples/nucleus/nucleus.py",
+          "np.bool 出现位置",
+          "改为 np.bool_。",
+          "NumPy 布尔类型兼容",
+          "文件：mrcnn/model.py；函数：load_image_gt()；修改后第 1273 行。",
+          "修改前：",
+          "mask = mask.astype(np.bool)",
+          "修改后：",
+          "mask = mask.astype(np.bool_)",
+          "修改原因：NumPy 1.24 删除 np.bool 别名，旧代码在数据增强后将 mask 转回布尔类型时会报错。修改仅替换类型别名，不改变 mask 的布尔语义。",
+          "HDF5 官方权重加载分支",
+          "文件：mrcnn/model.py；函数：MaskRCNN.load_weights()；原材料定位约第 2120 行。",
+          "修改前（原版内部加载器）：",
+          "if by_name:    hdf5_format.load_weights_from_hdf5_group_by_name(f, layers)else:    hdf5_format.load_weights_from_hdf5_group(f, layers)",
+          "修改后（普通加载场景）：",
+          "if not exclude:    self.keras_model.load_weights(filepath, by_name=by_name)    self.set_log_dir(filepath)    return# exclude 不为空时，继续执行后续原有 HDF5 分支",
+          "修改原因：TensorFlow 2.10 下旧内部 HDF5 loader 可能不报错，但未将权重真正写入部分网络层，导致 conv1 等层仍为随机初始化。",
+          "修改范围：仅在 exclude 为空的普通权重加载场景使用 Keras 公开 API；exclude 不为空时保留原有分支，避免未经验证地改变迁移训练行为。已通过 conv1 参数一致性和三张图片推理验证普通加载路径。",
+          "Mask R-CNN：mask 缩放与新增文件",
+          "bool mask 缩放数值修复",
+          "补充兼容修改：另有修复记录列出 mrcnn/utils.py 中约第 533、551、571、574 行的 np.bool 也改为 np.bool_；这些位置属于布尔类型别名兼容，与下方 resize() 的 float32 插值修复是两项不同修改。",
+          "文件：mrcnn/utils.py；函数：resize()；原材料将该处标注为约第 898 行。以下为函数体关键代码，代码片段行号按函数节选显示。",
+          "修改前：",
+          "def resize(image, output_shape, order=1, mode='constant', cval=0,           clip=True, preserve_range=False, anti_aliasing=False,           anti_aliasing_sigma=None):    if LooseVersion(skimage.__version__) >= LooseVersion(\"0.14\"):        return skimage.transform.resize(            image, output_shape, order=order, mode=mode, cval=cval,            clip=clip, preserve_range=preserve_range,            anti_aliasing=anti_aliasing,            anti_aliasing_sigma=anti_aliasing_sigma)",
+          "修改后新增的两行：",
+          "if image.dtype == np.bool_ and order != 0:    image = image.astype(np.float32)",
+          "修改原因：新版 scikit-image 不允许 bool 类型直接进行高阶插值。此前若简单转成 uint8 且 preserve_range=False，前景值 1 可能被归一化为约 1/255，后续 round 后 mini-mask 会全部变成 0。",
+          "修改作用：在 resize 前转成 float32，保留 0/1 数值范围；后续调用方继续按原流程阈值化或转回布尔类型。",
+          "新增课程辅助代码文件",
+          "新增文件完整路径",
+          "代码职责",
+          "主要输出/验证内容",
+          "course_support/run_inference.py",
+          "建立 COCO inference 配置；调用原 Mask R-CNN 模型构建、load_weights() 和 detect()；读取项目 images。",
+          "三张图片的检测框、类别、分数、实例 mask 可视化 JPG 和 JSON。",
+          "course_support/run_shapes_training_validation.py",
+          "生成 Shapes 小数据；检查原始 mask、bbox、mini-mask 和 DataGenerator batch；执行最小训练。",
+          "训练日志、mask 流程报告、checkpoint 保存和重新加载验证。",
+          "新增代码之外的运行材料",
+          "mask_rcnn_coco.h5：官方 COCO 预训练权重，不是新增代码。",
+          "Shapes：使用项目自带的合成图形数据进行最小训练闭环，不代表 COCO 完整训练。",
+          "三图推理结果 JPG/JSON、Shapes checkpoint 和报告文件属于运行产物，不应列为 GitHub 源码修改。",
+          "验证边界：已验证官方权重加载、三图实例分割、Shapes mask 数据流、最小训练和 checkpoint 重载；未完成完整 COCO 训练和独立 mAP 评估。",
+          "3. YOLO v3",
+          "PyTorch 2 的 torch._six 兼容修改",
+          "文件：yolo_v3-master/dataset.py；导入区第 20—25 行。",
+          "修改前：",
+          "from torch._six import string_classes, int_classes",
+          "修改后：",
+          "try:    from torch._six import string_classes, int_classesexcept ModuleNotFoundError:    # torch._six was removed in PyTorch 2    string_classes = (str, bytes)    int_classes = int",
+          "修改原因：torch._six 是旧版 PyTorch 的私有模块，在 PyTorch 2 中被移除；原导入会导致 dataset.py 无法导入。修改后保留原来对字符串和整数类型的判断。",
+          "NumPy 类型与 CVAT 组合标签解析",
+          "文件：dataset.py；函数：CVATDataset；原材料定位约第 255—260 行。",
+          "修改前关键表达式：",
+          "self.class2id[l['cls']]....astype(np.float)",
+          "修改后关键表达式：",
+          "self.class2id[l['cls'].split(',')[0].strip()]....astype(np.float64)",
+          "具体改动：一是将已经从新版 NumPy 移除的 np.float 替换为 np.float64；二是对 CVAT XML 中的组合标签按逗号拆分并取第一个类别名称。例如 `x_wing,tie` 按本课程单类别标注规则映射为 `x_wing`。这不是多标签检测实现，不应理解为一个框同时保留两个类别。",
+          "行号说明：原材料将该段定位为约第 258 行；修复记录中类别字典访问定位为第 255 行。这里按 CVATDataset 代码段定位，最终行号需对最终归档文件复核。",
+          "本文件具体修改汇总",
+          "位置",
+          "修改前",
+          "修改后",
+          "作用",
+          "dataset.py:20",
+          "直接导入 torch._six",
+          "try/except 回退到 str、bytes、int",
+          "兼容 PyTorch 2。",
+          "CVATDataset，约 255 行",
+          "self.class2id[l['cls']]",
+          "self.class2id[l['cls'].split(',')[0].strip()]",
+          "读取课程 XML 组合标签。",
+          "CVATDataset，约 257 行",
+          "np.float",
+          "np.float64",
+          "兼容新版 NumPy。",
+          "验证记录：dataset 模块导入成功；项目自带 CVAT 数据 36 张图片可读取。",
+          "YOLO v3：检测层与设备迁移",
+          "YOLO 检测层跟随输入张量设备",
+          "文件：yolo_v3-master/yololayer.py；函数：YoloLayer.forward()；主要修改位于约第 37—102 行。",
+          "修改前代表性代码：",
+          "anchors_all = torch.FloatTensor(self.anchors_all) / stridepred_boxes = torch.FloatTensor(preds[..., :4].shape)obj_mask, noobj_mask = obj_mask.cuda(), noobj_mask.cuda()out = torch.cat((pred_boxes.cuda() * stride,                 preds_conf.cuda().unsqueeze(4),                 preds_cls.cuda()), 4)",
+          "修改后代表性代码：",
+          "device = x.deviceanchors_all = torch.as_tensor(    self.anchors_all, dtype=x.dtype, device=device) / stridepred_boxes = torch.empty_like(preds[..., :4])obj_mask, noobj_mask = obj_mask.to(device), noobj_mask.to(device)out = torch.cat((pred_boxes * stride,                 preds_conf.unsqueeze(4), preds_cls), 4)",
+          "具体变化：临时张量按输入 x 的 device 和 dtype 创建；pred_boxes 使用 empty_like；训练 mask 和 target 使用 .to(device)；删除对预测张量的无条件 .cuda()。",
+          "修改作用：同一份检测层代码可在 CPU 或 CUDA 设备上运行，避免 CPU 张量与 CUDA 张量混合运算。未修改三尺度检测头结构和损失公式。",
+          "test.py、train.py、evaluate.py 设备修改",
+          "文件：test.py、train.py、evaluate.py；修改点是推理 predict 函数和训练/评估中将输入送入模型的语句。现有记录没有保存这三个文件各自的精确行号，故按代码语句定位，不补造行号。",
+          "修改前：",
+          "imgs = sample['img'].cuda()inp, labels = inp.cuda(), labelsdet1, det2, det3 = net(sample['img'].cuda(), None)",
+          "修改后：",
+          "device = next(net.parameters()).deviceimgs = sample['img'].to(device)inp, labels = inp.to(device), labels.to(device)det1, det2, det3 = net(sample['img'].to(device), None)",
+          "分别作用：test.py 推理图片迁移到模型设备；train.py 输入和标签都迁移到模型设备；evaluate.py 评估图片迁移到模型设备。这样不再要求代码必须调用 CUDA。",
+          "YOLO v3：Letterbox 与新增课程脚本",
+          "Letterbox 边界框同步变换",
+          "文件：yolo_v3-master/transforms.py；类：IaaLetterbox；新增方法 _augment_bounding_boxes()，原材料定位约第 200—210 行。GitHub 原版只有图像增强流程，没有对应 bbox 回调。",
+          "200  def _augment_bounding_boxes(self, bounding_boxes_on_images,                                  random_state, parents, hooks):201      result = []202      height, width = self.dim[1], self.dim[0]203      for bounding_boxes_on_image in bounding_boxes_on_images:204          resize_w, resize_h, x_pad, y_pad = self._compute_height_width_pad(205              bounding_boxes_on_image.shape, height, width)206          new_shape = (resize_h, resize_w) + bounding_boxes_on_image.shape[2:]207          shifted = bounding_boxes_on_image.on(new_shape).shift(208              x=x_pad, y=y_pad)209          shifted.shape = (height, width) + bounding_boxes_on_image.shape[2:]210          result.append(shifted)211      return result",
+          "新增方法按图像相同的缩放比例调整 bbox，并叠加 x/y 补边偏移，最后设置为目标图像尺寸。修复原因是原流程只缩放/补边图像，边界框仍保留原图坐标，导致训练标签越界或落入错误网格。",
+          "新增 course_support 辅助脚本",
+          "新增文件",
+          "主要新增代码/用途",
+          "course_support/run_inference.py",
+          "加载 YOLOv3 权重并调用原网络、后处理执行图片推理；输出检测图和 JSON；包含 Windows 中文路径图片读取兼容。",
+          "course_support/run_dataset_train_one_batch.py",
+          "读取教师或学生自行准备的 CVAT XML 数据，调用原数据集、模型和损失，执行真实一 batch 训练并保存 checkpoint；包含中文路径读取兼容。",
+          "course_support/run_train_one_batch.py",
+          "使用随机教学数据验证一 batch 前向、损失、反向传播、参数更新和 checkpoint 流程。",
+          "辅助脚本路径与中文路径适配",
+          "YOLO v3 课程辅助脚本通过 __file__ 定位项目根目录；图片、CVAT 图片目录和 XML 标注通过参数传入，不依赖固定盘符，可从其他目录运行。已提供的图片读取兼容代码如下（原记录指出用于 run_inference.py 与 run_dataset_train_one_batch.py）：",
+          "def imread_unicode(path, flags=cv2.IMREAD_COLOR):    data = np.fromfile(str(path), dtype=np.uint8)    return cv2.imdecode(data, flags) if data.size else Nonecv2.imread = imread_unicode",
+          "该部分属于课程辅助入口的路径与图像读取适配，不改变原网络结构、检测头和损失函数。",
+          "验证记录：CPU 推理成功；CVAT 36 张图片可读取；一 batch 训练发生参数更新；checkpoint 保存并重新加载成功。完整训练和独立验证集 mAP 未完成。",
+          "4. YOLO v1",
+          "修改原文件 config.py",
+          "文件：05-YOLOv1/config.py；Misc 配置区，原材料定位第 30—31 行。",
+          "修改前：",
+          "28  num_workers = 229  pin_memory = True30  device = 'cuda'31  enable_wandb = True32",
+          "修改后：",
+          "28  num_workers = 229  pin_memory = True30  device = 'cuda' if __import__('torch').cuda.is_available() else 'cpu'31  enable_wandb = False32",
+          "第 30 行：由固定使用 cuda 改为检查 torch.cuda.is_available()，有 CUDA 时使用 GPU，否则使用 CPU。第 31 行：关闭 wandb 在线记录，避免课程运行必须配置外部在线服务。",
+          "这两项是运行环境配置调整，不改变 YOLO v1 网络结构、数据集编码和损失函数。",
+          "新增课程代码文件",
+          "新增文件",
+          "具体代码内容",
+          "说明",
+          "05-YOLOv1/demo_cpu.py",
+          "读取项目现有 Shape 数据；构造模型并在 CPU 执行一次前向；计算一次 YoloLoss；将真实标注框画在图片上并保存。",
+          "新增演示代码，不替换 model.py、dataset.py、run.py 或 evaluate.py。",
+          "05-YOLOv1/README_课程运行说明.md",
+          "说明项目目录、环境准备、CPU 演示入口、结果含义和未完成的验证边界。",
+          "新增课程说明文件。",
+          "05-YOLOv1/requirements.txt",
+          "固定 PyTorch 2.2.2、torchvision 0.17.2、NumPy 1.26.4 等课程环境依赖。",
+          "新增独立依赖入口。",
+          "新增运行结果文件（不是源代码）",
+          "demo_labelled.png：由 demo_cpu.py 生成的真实标签可视化图片，不是模型预测框。",
+          "tests.py：项目原有测试入口，不属于新增文件。",
+          "已验证：tests.py 通过；demo_cpu.py 在 CPU 上输出 input_shape=(3,448,448)、output_shape=(1,7,7,15)、loss=24.5618，并生成 demo_labelled.png。",
+          "未验证：run.py 完整训练收敛、正式 checkpoint 重载和独立验证集 mAP。",
+          "5. 验证范围和修改文件总表",
+          "项目",
+          "修改的原始代码文件",
+          "新增代码文件",
+          "Faster R-CNN",
+          "未将 Caffe 原文件改造成 PyTorch；保留原 Caffe 项目。",
+          "course_support/fasterrcnn_course.py；course_support/requirements.txt",
+          "Mask R-CNN",
+          "mrcnn/model.py；mrcnn/utils.py；samples/balloon/balloon.py；samples/coco/coco.py；samples/nucleus/nucleus.py",
+          "course_support/run_inference.py；course_support/run_shapes_training_validation.py",
+          "YOLO v3",
+          "dataset.py；yololayer.py；test.py；train.py；evaluate.py；transforms.py",
+          "course_support/run_inference.py；course_support/run_dataset_train_one_batch.py；course_support/run_train_one_batch.py",
+          "YOLO v1",
+          "config.py",
+          "demo_cpu.py；README_课程运行说明.md；requirements.txt",
+          "实际验证范围与结论",
+          "项目",
+          "已验证",
+          "Faster R-CNN",
+          "PyTorch 教学迁移版官方 COCO 权重推理；一 batch 训练；checkpoint 保存与重载。",
+          "Mask R-CNN",
+          "官方 COCO 权重加载；三图实例分割；Shapes mask 数据流；最小训练与 checkpoint 重载。",
+          "YOLO v3",
+          "CPU 推理；CVAT 36 张数据读取；一 batch 参数更新；checkpoint 保存与重载。",
+          "YOLO v1",
+          "tests.py；CPU 前向；Loss 计算；真实标签框可视化。",
+          "参考代码限制：完整 COCO、CVAT 和 YOLO v1 训练数据不随源码归档提供；Faster R-CNN、YOLO v3 的训练入口需要先准备外部数据。官方推理权重按项目内相对路径读取，辅助脚本已通过实际归档路径复测。",
+          "参考代码数据范围：完整 COCO、CVAT 和 YOLO v1 训练数据不随源码归档提供。YOLO v1 仅保留 CPU 演示所需的一个样本；Faster R-CNN 与 YOLO v3 的数据训练入口需要自行准备外部数据。官方推理权重保存在各项目约定的相对目录中。"
+        ]
+      },
+      {
+        "id": "r08",
+        "name": "上机五.docx",
+        "group": 5,
+        "reference": false,
+        "source": "assets/references/上机五.docx",
+        "text": "assets/practicals/r08/report.txt",
+        "sha256": "686b59b5dacabd135a694772c2e4c494eea473cb7df25d8d50897f34054ebed3",
+        "images": [
+          {
+            "id": "r08-000",
+            "src": "assets/practicals/r08/000.png",
+            "width": 1242,
+            "height": 255,
+            "context": "上机练习1",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r08-001",
+            "src": "assets/practicals/r08/001.png",
+            "width": 1245,
+            "height": 561,
+            "context": "上机练习1",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r08-002",
+            "src": "assets/practicals/r08/002.png",
+            "width": 1281,
+            "height": 960,
+            "context": "上机练习1",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r08-003",
+            "src": "assets/practicals/r08/003.png",
+            "width": 1276,
+            "height": 955,
+            "context": "上机练习1",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r08-004",
+            "src": "assets/practicals/r08/004.png",
+            "width": 1252,
+            "height": 976,
+            "context": "上机练习1",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r08-005",
+            "src": "assets/practicals/r08/005.png",
+            "width": 1236,
+            "height": 438,
+            "context": "上机练习2",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r08-006",
+            "src": "assets/practicals/r08/006.png",
+            "width": 1276,
+            "height": 955,
+            "context": "上机练习2",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r08-007",
+            "src": "assets/practicals/r08/007.png",
+            "width": 1437,
+            "height": 957,
+            "context": "上机练习2",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r08-008",
+            "src": "assets/practicals/r08/008.png",
+            "width": 631,
+            "height": 958,
+            "context": "上机练习2",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r08-009",
+            "src": "assets/practicals/r08/009.png",
+            "width": 423,
+            "height": 1411,
+            "context": "上机练习2",
+            "original": "word/media/image10.png"
+          },
+          {
+            "id": "r08-010",
+            "src": "assets/practicals/r08/010.png",
+            "width": 433,
+            "height": 1281,
+            "context": "上机练习2",
+            "original": "word/media/image11.png"
+          },
+          {
+            "id": "r08-011",
+            "src": "assets/practicals/r08/011.png",
+            "width": 1257,
+            "height": 219,
+            "context": "上机练习2",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r08-012",
+            "src": "assets/practicals/r08/012.png",
+            "width": 1180,
+            "height": 822,
+            "context": "上机练习2",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r08-013",
+            "src": "assets/practicals/r08/013.png",
+            "width": 1249,
+            "height": 291,
+            "context": "上机练习3",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r08-014",
+            "src": "assets/practicals/r08/014.png",
+            "width": 1275,
+            "height": 964,
+            "context": "上机练习3",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r08-015",
+            "src": "assets/practicals/r08/015.png",
+            "width": 1234,
+            "height": 544,
+            "context": "上机练习3",
+            "original": "word/media/image16.png"
+          },
+          {
+            "id": "r08-016",
+            "src": "assets/practicals/r08/016.png",
+            "width": 1242,
+            "height": 187,
+            "context": "上机练习4",
+            "original": "word/media/image17.png"
+          },
+          {
+            "id": "r08-017",
+            "src": "assets/practicals/r08/017.png",
+            "width": 949,
+            "height": 952,
+            "context": "上机练习4",
+            "original": "word/media/image18.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习1",
+          "思考题：",
+          "（1）Faster R-CNN 先由 RPN 生成候选区域再分类回归，是因为它属于两阶段检测器：RPN 先在共享卷积特征上密集生成锚框、判断前景背景并做初步框回归，从全图海量位置中粗筛出少量可能含目标的候选区域；第二阶段再把这些候选区域经 RoIAlign 统一尺寸后送检测头做精细的类别判断和边界框修正。这样既把 \"目标大概在哪\" 和 \"是什么类别\" 解耦、避免在全图上逐位置做完整分类造成的巨大计算浪费，又通过共享 Backbone 避免重复卷积，定位和分类都更准确。",
+          "（2）FPN 能帮助检测不同尺寸目标，是因为它通过自顶向下的路径把高层语义强但分辨率低的特征与低层空间细节丰富的特征逐层横向融合，在多个不同分辨率的层级上输出特征图：感受野大的粗特征图负责大物体，保留细节的细特征图负责小物体，不同尺度的候选框被分配到对应层级上，从而让网络在一次前向中同时兼顾大小目标。",
+          "（3）COCO 的 bbox 用 [x, y, width, height] 表示左上角加宽高，而 torchvision 等检测模型要求 [x1, y1, x2, y2] 两个角点坐标，二者形式不同不能直接使用，必须换算为 x2=x+width、y2=y+height，并按图像宽高裁剪边界、剔除宽高不为正的无效框，否则框会与目标实际位置错开，导致定位和训练错误。",
+          "（4）一次训练 batch 的 loss 下降不能说明检测精度提高，因为这个 loss 只是当前少数样本上的经验误差，受初始化、学习率和正负样本配比影响很大，单次下降可能只是暂时拟合了这几张图；它远未完成一个 epoch 更谈不上收敛，而检测精度需要在独立验证集上用 Precision、Recall、AP、mAP 来衡量，训练 loss 不能代表泛化能力和真实检测效果。",
+          "上机练习2",
+          "思考题：",
+          "（1）实例分割与语义分割的区别在于：语义分割只给每个像素分配一个类别标签，不区分同类的不同个体，画面中多只同类动物会被连成同一块区域；实例分割则在类别之外为每个目标实例单独输出一张二值掩膜，同类的不同个体各自独立成 mask，能区分出 \"这是第几个目标\"。",
+          "（2）Mask R-CNN 在检测分支之外还需要 mask 分支，是因为分类和边界框回归只能给出目标类别和外接矩形，矩形框内部仍混有背景和相邻物体，无法得到目标的精确轮廓；mask 分支在 RoIAlign 之后接入全卷积网络，在框内逐像素预测前景概率，输出实例的像素级轮廓，没有它就只能做检测而无法完成实例分割。",
+          "（3）Mini-mask 能减少显存占用，是因为完整实例 mask 与原图同尺寸、每个正样本 RoI 都存一张大图非常耗显存，Mini-mask 先按实例边界框把掩膜裁剪到 RoI 范围内、再缩放到固定的小尺寸（本项目为 56×56）作为训练监督，需要可视化时再映射回原图，像素数量大幅下降，从而显著降低显存占用。",
+          "（4）原始 mask 有前景像素但训练 batch 的 mask loss 仍可能为 0，是因为 mask loss 只在匹配到真实前景实例的正样本 RoI 上计算，若随机初始化的 RPN 提出的候选框都没有与真实实例 IoU 超过 0.5 的正 RoI，该 batch 就没有可监督的 mask 样本，mask 分支拿不到监督信号，loss 自然为 0；这是候选框匹配问题而非 mask 数据丢失，本次训练 batch 的 mrcnn_bbox_loss、mrcnn_mask_loss 为 0 正是这种情况。",
+          "上机练习3",
+          "思考题：",
+          "（1）YOLO v3 在三个不同尺度特征图上预测，是因为单一尺度特征难以兼顾大小物体：深层特征分辨率低、小物体细节丢失，浅层特征语义弱、大物体判别力不足；在三个不同分辨率层级上分别预测，细特征图管小目标、粗特征图管大目标，多尺度并行使网络对不同尺寸目标都有较好表达能力。",
+          "（2）Anchor 的宽高决定预测框的初始形状，因为 YOLO v3 解码时 b_w=p_w·e^{t_w}、b_h=p_h·e^{t_h}，网络只预测相对 Anchor 的缩放比例，最终框宽高是在 Anchor 先验宽高上乘一个指数因子；Anchor 越接近真实目标的宽高比和尺度，网络需要学习的缩放越小、越容易匹配，Anchor 形状偏差过大则定位更难。",
+          "（3）Letterbox 后必须同步变换边界框坐标，是因为 Letterbox 先按统一比例缩放图像再在短边补黑边（x'=s·x+p_x、y'=s·y+p_y），图像和框是同一目标在不同坐标系下的表示，若只缩放图像而不把框的两个角点做相同的缩放和平移，标签框就会与目标位置错开、落入错误网格，训练信号失效。",
+          "（4）置信度阈值和 NMS 阈值作用不同：置信度阈值控制候选框的最低分数，低于它的框直接丢弃，决定哪些框有资格保留、影响检出数量；NMS 阈值控制重复框的抑制强度，按分数从高到低保留框并把与已保留框 IoU 超过该阈值的其他框抑制掉，决定两个框重叠到什么程度算同一目标，主要去除同一目标周围的重复检测框。",
+          "（5）一次 CVAT 训练 batch 的 loss 不能代表检测精度，因为它只是少数几张图上的训练误差，随机初始化下数值波动大，一个 batch 远未完成训练也不收敛，本次仅用 CVAT 数据验证了数据读取、前向、反向传播、参数更新和 checkpoint 保存重载的闭环，检测精度必须在独立验证集上用 Precision、Recall、AP、mAP 评估，不能凭单次 loss 判断。",
+          "上机练习4",
+          "思考题：",
+          "（1）YOLO v1 由目标中心所在网格负责预测，是因为它把整图划成 S×S 网格、让中心点落入哪个网格就由该网格预测该目标，这样输出结构固定、预测流程直接，每个目标有唯一归属网格，避免多个网格重复预测同一目标；但代价是同一网格内出现多个目标时难以充分独立预测，小目标中心稍有偏移也可能换网格。",
+          "（2）经典输出 S×S×(B×5+C) 中，S×S 是网格行列数，B 是每个网格预测的边界框数，每个框的 5 个量是中心坐标 x,y、宽高 w,h 和置信度，最后的 C 是类别数、对应该网格属于各类别的概率；本项目演示输出为 (1,7,7,15)，即 batch=1、7×7 网格、每网格 15 维，具体拆分以项目 config.py 和 model.py 为准，不能直接套用教材的 30 维。",
+          "（3）YOLO v1 与 YOLO v3 在多尺度和 Anchor 上的区别是：YOLO v1 用单一网格、单一尺度输出且无 Anchor，直接回归框宽高，对密集小目标和多尺度目标表达有限；YOLO v3 用更深的 Darknet-53 主干、在三个分辨率尺度融合特征并行预测，并引入 Anchor 先验框只学习相对偏移，检测更稳定。而仍需要独立验证集和 mAP，是因为训练 loss 只反映拟合程度、无法衡量泛化，必须在模型未见过的独立验证集上统计 Precision、Recall，并在不同置信度阈值下求 PR 曲线下的 AP、再对各类别取平均得到 mAP，才能客观可比地评价检测性能，一次前向或标签可视化不能替代完整测试集推理和 mAP 评估。"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机5.pdf"
+  },
+  {
+    "number": 6,
+    "name": "上机六",
+    "reports": [
+      {
+        "id": "r09",
+        "name": "上机六.docx",
+        "group": 6,
+        "reference": false,
+        "source": "assets/references/上机六.docx",
+        "text": "assets/practicals/r09/report.txt",
+        "sha256": "8d9d8f7102897e6311967b377c5dd1933bc76488f6a676640ca405e718b4048a",
+        "images": [
+          {
+            "id": "r09-000",
+            "src": "assets/practicals/r09/000.png",
+            "width": 981,
+            "height": 438,
+            "context": "上机练习1",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r09-001",
+            "src": "assets/practicals/r09/001.png",
+            "width": 994,
+            "height": 1000,
+            "context": "上机练习1",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r09-002",
+            "src": "assets/practicals/r09/002.png",
+            "width": 577,
+            "height": 88,
+            "context": "上机练习1",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r09-003",
+            "src": "assets/practicals/r09/003.png",
+            "width": 1320,
+            "height": 538,
+            "context": "上机练习1",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r09-004",
+            "src": "assets/practicals/r09/004.png",
+            "width": 1317,
+            "height": 394,
+            "context": "上机练习1",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r09-005",
+            "src": "assets/practicals/r09/005.png",
+            "width": 655,
+            "height": 1138,
+            "context": "上机练习1",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r09-006",
+            "src": "assets/practicals/r09/006.png",
+            "width": 744,
+            "height": 427,
+            "context": "上机练习1",
+            "original": "word/media/image7.png"
+          },
+          {
+            "id": "r09-007",
+            "src": "assets/practicals/r09/007.png",
+            "width": 709,
+            "height": 435,
+            "context": "上机练习1",
+            "original": "word/media/image8.png"
+          },
+          {
+            "id": "r09-008",
+            "src": "assets/practicals/r09/008.png",
+            "width": 657,
+            "height": 369,
+            "context": "上机练习1",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r09-009",
+            "src": "assets/practicals/r09/009.png",
+            "width": 862,
+            "height": 43,
+            "context": "上机练习1",
+            "original": "word/media/image10.png"
+          },
+          {
+            "id": "r09-010",
+            "src": "assets/practicals/r09/010.png",
+            "width": 216,
+            "height": 237,
+            "context": "上机练习1",
+            "original": "word/media/image11.png"
+          },
+          {
+            "id": "r09-011",
+            "src": "assets/practicals/r09/011.png",
+            "width": 1798,
+            "height": 897,
+            "context": "一级检测：",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r09-012",
+            "src": "assets/practicals/r09/012.png",
+            "width": 1798,
+            "height": 903,
+            "context": "二级检测：",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r09-013",
+            "src": "assets/practicals/r09/013.png",
+            "width": 1792,
+            "height": 898,
+            "context": "三级检测：",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r09-014",
+            "src": "assets/practicals/r09/014.png",
+            "width": 703,
+            "height": 393,
+            "context": "测试指标：",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r09-015",
+            "src": "assets/practicals/r09/015.png",
+            "width": 1059,
+            "height": 487,
+            "context": "上机练习3",
+            "original": "word/media/image16.png"
+          },
+          {
+            "id": "r09-016",
+            "src": "assets/practicals/r09/016.png",
+            "width": 954,
+            "height": 955,
+            "context": "上机练习3",
+            "original": "word/media/image17.png"
+          },
+          {
+            "id": "r09-017",
+            "src": "assets/practicals/r09/017.png",
+            "width": 958,
+            "height": 954,
+            "context": "上机练习3",
+            "original": "word/media/image18.png"
+          },
+          {
+            "id": "r09-018",
+            "src": "assets/practicals/r09/018.png",
+            "width": 958,
+            "height": 952,
+            "context": "上机练习3",
+            "original": "word/media/image19.png"
+          },
+          {
+            "id": "r09-019",
+            "src": "assets/practicals/r09/019.png",
+            "width": 936,
+            "height": 481,
+            "context": "上机练习3",
+            "original": "word/media/image20.png"
+          },
+          {
+            "id": "r09-020",
+            "src": "assets/practicals/r09/020.png",
+            "width": 972,
+            "height": 487,
+            "context": "上机练习4",
+            "original": "word/media/image21.png"
+          },
+          {
+            "id": "r09-021",
+            "src": "assets/practicals/r09/021.png",
+            "width": 1575,
+            "height": 958,
+            "context": "上机练习4",
+            "original": "word/media/image22.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习1",
+          "思考题：",
+          "（1）提高热力图阈值后，只有被多个候选窗反复投票的像素能保留，单帧偶发的背景误检更容易被清零，误检率下降；但响应较弱的真车 —— 远处小车、部分遮挡或光照不佳的目标 —— 票数可能不足阈值被一并清掉，漏检率上升，框也可能变小或丢失，阈值本质是 Precision 与 Recall 的折中，越高越保守、越低越敏感。",
+          "（2）图块分类准确率只反映裁剪好的 64×64 车 / 非车图块上 SVM 判对错的能力，衡量局部 HOG 与颜色特征的可分性，不能直接代表视频检测的最终表现，因为视频结果还要经过滑窗覆盖是否完整、尺度是否匹配、热力图阈值、连通域合并、多帧累积等环节；图块准确率高只能说明分类器本身可靠，不等于视频里不漏检、不多框，最终效果仍要以检测帧和导出视频为准。",
+          "（3）固定模板尺度和方向单一，车辆远近导致尺寸变化、角度或车型不同时，模板相似度明显下降，容易漏检或定位偏移；多尺度窗口解决 \"目标在画面中大小不一\" 的搜索覆盖问题，用不同 scale 生成不同尺寸候选窗遍历路面，线性 SVM 解决 \"每个候选窗是不是车\" 的判别问题，基于 HOG 和颜色特征给出分类判决，前者负责在哪里找、找多大，后者负责找到的窗判成哪一类。",
+          "上机练习2",
+          "一级检测：",
+          "二级检测：",
+          "三级检测：",
+          "测试指标：",
+          "思考题：",
+          "（1）积分图保存从左上角到每个位置的累计像素和，设积分为 I (x,y)，矩形左上 (x1,y1)、右下 (x2,y2)，区域和等于 I (x2,y2) − I (x1−1,y2) − I (x2,y1−1) + I (x1−1,y1−1)，四个角点查表加减即可；Haar 特征本质是几个矩形的明暗差，都能拆成这种矩形求和，不必逐像素累加，所以海量特征计算速度大幅提高。",
+          "（2）弱分类器增多后强分类器拟合能力逐步增强，Precision 通常上升、误检率下降，Recall 在一定阶段也改善；但提升不会无限持续，弱分类器过多、组合过拟合训练样本后，召回可能停滞甚至下降，误检反弹，训练推理耗时也增加，级联前级判别过强还可能把真脸挡在后面，因此数量要在检测率、误检率和速度间权衡，并非越多越好。",
+          "（3）单个弱分类器只依据一个 Haar 特征的明暗差做阈值二值判断，特征简单、边界弱，对光照、姿态、位置变化敏感，无法稳定区分人脸与背景；AdaBoost 每轮把上轮分错样本权重调高、分对样本调低，迫使下一轮弱分类器聚焦难分样本，再按各弱分类器表现分配权重加权投票，组合成强分类器，整体提升人脸与背景的区分能力。",
+          "（4）前级只用少量弱分类器快速宽松地剔除绝大多数明显背景窗口，允许漏掉少量人脸换取速度；后级用越来越多弱分类器逐级收紧，对通过前级的候选精细判别，承担提高准确率、压误检的任务。若每个窗口都直接经过全部强分类器，海量背景窗都要走完整流程，计算量无法承受，级联正是靠先粗后细、逐级淘汰的串行结构兼顾速度与精度。",
+          "（5）EINSTEIN_POS=(73,207) 是原合影缩略到 384×288 后爱因斯坦脸部在灰度数组中的行列坐标，换照片后人脸数量、排布位置、缩放比例全不同，这个坐标必然指到错误区域；调整时先显示新照片灰度图，对照目标人脸重新读取行列坐标替换 EINSTEIN_POS，必要时同步核对 WINDOW_SIZE 和缩略目标尺寸，再重跑取样显示单元。",
+          "上机练习3",
+          "思考题：",
+          "（1）距离矩阵对称是因为欧氏距离 d (i,j)=‖emb_i−emb_j‖₂ 满足对称性，向量差平方和与相减顺序无关，d (i,j)=d (j,i)，所以上三角和下三角对应位置相等；对角线是向量与自身相减，差值为零，因此对角线距离都是 0。",
+          "（2）待测人身份不在图库中时，若只按距离最近挑选参考照，系统仍会强行把他识别成图库中最相似的一位，出现误识，而且这种最近距离通常偏大；正确做法是设距离阈值，到所有参考照的距离都超阈值时判定为 \"未知身份、不在库\"，而不是机械输出最近邻标签。（3）人脸过小时可用于检测和提特征的分辨率不足，MTCNN 框和关键点不稳，裁剪后信息少，嵌入向量区分度下降；被遮挡时可见区域残缺，检测框可能漏检或偏移，后续对齐和特征提取受影响，比对距离变大，容易误识甚至漏检；遮挡严重或脸特别小时 MTCNN 可能直接检测不到人脸，后续比对无从进行。",
+          "上机练习4",
+          "思考题：",
+          "（1）矩形框只给出人脸位置范围，五个关键点（双眼、鼻尖、嘴角）提供面部形状和姿态信息，既可用于后续对齐、校正侧脸和旋转姿态，也作为监督信号约束网络学习更稳定的人脸结构；框和关键点互相印证，在侧脸、遮挡、低分辨率下仍能保持较可靠的定位。",
+          "（2）MobileNet0.25 是轻量骨干网络，负责从输入图像提取多尺度基础特征；FPN 融合不同层级特征，把高层语义和低层细节结合，兼顾小脸和大脸；SSH 在融合特征上做局部增强，扩大感受野、强化局部上下文，三者依次完成提特征、融尺度、增强局部的分工。",
+          "（3）置信度阈值调高，保留候选框变少，误检下降，但小脸、模糊脸、侧脸易漏检；调低则召回上升、误检增多。NMS 阈值调高，重叠框更容易同时保留，重复框增多；调低则去重更激进，同一人脸可能被压成残框，相邻人脸框也可能被误删。误检、漏检、重复框要在两类阈值间折中，没有单方向的最优值。"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机6.pdf"
+  },
+  {
+    "number": 7,
+    "name": "上机七",
+    "reports": [
+      {
+        "id": "r10",
+        "name": "上机七.docx",
+        "group": 7,
+        "reference": false,
+        "source": "assets/references/上机七.docx",
+        "text": "assets/practicals/r10/report.txt",
+        "sha256": "89081b445ce91d36f285a496e0b70300d3464a4ab3b6ff993ae6add4ec4484bb",
+        "images": [
+          {
+            "id": "r10-000",
+            "src": "assets/practicals/r10/000.png",
+            "width": 640,
+            "height": 480,
+            "context": "运行记录：default：8.822秒，cuda:0；occlusion：8.048秒，cuda:0；person2：0.038秒，cuda:0",
+            "original": "word/media/image1.png"
+          },
+          {
+            "id": "r10-001",
+            "src": "assets/practicals/r10/001.png",
+            "width": 480,
+            "height": 640,
+            "context": "运行记录：default：8.822秒，cuda:0；occlusion：8.048秒，cuda:0；person2：0.038秒，cuda:0",
+            "original": "word/media/image2.png"
+          },
+          {
+            "id": "r10-002",
+            "src": "assets/practicals/r10/002.png",
+            "width": 843,
+            "height": 217,
+            "context": "默认图片、多人图片与自行添加遮挡后的结果对照，展示人物裁剪和遮挡对骨架估计的影响。",
+            "original": "word/media/image3.png"
+          },
+          {
+            "id": "r10-003",
+            "src": "assets/practicals/r10/003.png",
+            "width": 480,
+            "height": 640,
+            "context": "e native build backend；native_height320：1.867秒，OpenPose native build backend；native_person1：0.977秒，OpenPose native build backend；native_video：162.913秒，OpenPose native build backend",
+            "original": "word/media/image4.png"
+          },
+          {
+            "id": "r10-004",
+            "src": "assets/practicals/r10/004.png",
+            "width": 480,
+            "height": 640,
+            "context": "e native build backend；native_height320：1.867秒，OpenPose native build backend；native_person1：0.977秒，OpenPose native build backend；native_video：162.913秒，OpenPose native build backend",
+            "original": "word/media/image5.png"
+          },
+          {
+            "id": "r10-005",
+            "src": "assets/practicals/r10/005.png",
+            "width": 942,
+            "height": 250,
+            "context": "官方OpenPose原生CPU程序结果：输入高度160与320的同图对照，以及完整视频第100帧。",
+            "original": "word/media/image6.png"
+          },
+          {
+            "id": "r10-006",
+            "src": "assets/practicals/r10/006.jpg",
+            "width": 320,
+            "height": 240,
+            "context": "运行记录：basketball：0.625秒，cuda:0；default：2.023秒，cuda:0；short1s：0.703秒，cuda:0",
+            "original": "word/media/image7.jpg"
+          },
+          {
+            "id": "r10-007",
+            "src": "assets/practicals/r10/007.jpg",
+            "width": 320,
+            "height": 240,
+            "context": "运行记录：basketball：0.625秒，cuda:0；default：2.023秒，cuda:0；short1s：0.703秒，cuda:0",
+            "original": "word/media/image8.jpg"
+          },
+          {
+            "id": "r10-008",
+            "src": "assets/practicals/r10/008.png",
+            "width": 918,
+            "height": 238,
+            "context": "射箭、投篮及自行截取的1秒投篮片段的动作预测结果对照。",
+            "original": "word/media/image9.png"
+          },
+          {
+            "id": "r10-009",
+            "src": "assets/practicals/r10/009.jpg",
+            "width": 768,
+            "height": 576,
+            "context": "运行记录：default：55.723秒，CPU；winsize21：61.158秒，CPU",
+            "original": "word/media/image10.jpg"
+          },
+          {
+            "id": "r10-010",
+            "src": "assets/practicals/r10/010.jpg",
+            "width": 768,
+            "height": 576,
+            "context": "运行记录：default：55.723秒，CPU；winsize21：61.158秒，CPU",
+            "original": "word/media/image11.jpg"
+          },
+          {
+            "id": "r10-011",
+            "src": "assets/practicals/r10/011.png",
+            "width": 894,
+            "height": 235,
+            "context": "同一视频、同一时刻的光流结果，仅将winsize由15改为21。",
+            "original": "word/media/image12.png"
+          },
+          {
+            "id": "r10-012",
+            "src": "assets/practicals/r10/012.png",
+            "width": 1594,
+            "height": 1579,
+            "context": "运行记录：default：52.471秒，CPU；R4：3.546秒，CPU",
+            "original": "word/media/image13.png"
+          },
+          {
+            "id": "r10-013",
+            "src": "assets/practicals/r10/013.png",
+            "width": 1594,
+            "height": 1579,
+            "context": "运行记录：default：52.471秒，CPU；R4：3.546秒，CPU",
+            "original": "word/media/image14.png"
+          },
+          {
+            "id": "r10-014",
+            "src": "assets/practicals/r10/014.png",
+            "width": 861,
+            "height": 238,
+            "context": "固定随机种子42，CV模型原始R与R乘以4的结果对照；全部十个示例的运行记录见正文。",
+            "original": "word/media/image15.png"
+          },
+          {
+            "id": "r10-015",
+            "src": "assets/practicals/r10/015.jpg",
+            "width": 2560,
+            "height": 720,
+            "context": "运行记录：default：2.681秒，CPU",
+            "original": "word/media/image16.jpg"
+          },
+          {
+            "id": "r10-016",
+            "src": "assets/practicals/r10/016.png",
+            "width": 921,
+            "height": 240,
+            "context": "原始关节点与卡尔曼滤波后关节点的同期对照，正文记录平滑与滞后的具体数据。",
+            "original": "word/media/image17.png"
+          },
+          {
+            "id": "r10-017",
+            "src": "assets/practicals/r10/017.jpg",
+            "width": 768,
+            "height": 576,
+            "context": "运行记录：default：26.357秒，cuda:0",
+            "original": "word/media/image18.jpg"
+          },
+          {
+            "id": "r10-018",
+            "src": "assets/practicals/r10/018.jpg",
+            "width": 768,
+            "height": 576,
+            "context": "运行记录：default：26.357秒，cuda:0",
+            "original": "word/media/image19.jpg"
+          },
+          {
+            "id": "r10-019",
+            "src": "assets/practicals/r10/019.png",
+            "width": 873,
+            "height": 235,
+            "context": "完整视频的YOLOv5检测和Deep SORT轨迹编号结果，正文记录ID保持的帧区间。",
+            "original": "word/media/image20.png"
+          }
+        ],
+        "paragraphs": [
+          "上机练习一  AlphaPose 人体姿态识别",
+          "运行记录：default：8.822秒，cuda:0；occlusion：8.048秒，cuda:0；person2：0.038秒，cuda:0",
+          "默认图片、多人图片与自行添加遮挡后的结果对照，展示人物裁剪和遮挡对骨架估计的影响。",
+          "思考题：",
+          "（1）输入经 person_boxes 调用 YOLOv5s 检测人物；pose_model 加载 FastPose ResNet50；estimate_pose 对每个人做 192×256 仿射裁剪，生成17点热图并映射回原图；alphapose 保存骨架和 JSON。eval() 切换推理行为，inference_mode() 关闭梯度，不更新模型权重。",
+          "（2）person-1 首个人物鼻(327.49,216.49,0.910)、左肩(350.73,214.17,0.869)、左腕(367.00,258.33,0.879)，与中央球员对应。左边界人物已有检测框[0,271,40,476]，两踝分数0.134、0.102低于绘图阈值0.15，所以这里是关节点低置信度，不是整个人物漏检。person-2 站立人物相应分数为0.941、0.905、0.931。",
+          "（3）person-2 最右侧检测框[392,260,480,586]对应的鼻坐标却为(354.82,297.25)，骨架明显跨到相邻人物。可能是裁剪包含相邻人和遮挡。自行在person-1中间三分之一区域加灰色遮挡后，局部人物的鼻分数降至0.027，检测框也缩小到[311,321,360,418]。下一次改用无遮挡输入、检查检测裁剪和姿态候选去重；高分也不能当作定位准确率。",
+          "上机练习二  OpenPose BODY_25 人体姿态识别",
+          "运行记录：native_default：1.937秒，OpenPose native build backend；native_height320：1.867秒，OpenPose native build backend；native_person1：0.977秒，OpenPose native build backend；native_video：162.913秒，OpenPose native build backend",
+          "官方OpenPose原生CPU程序结果：输入高度160与320的同图对照，以及完整视频第100帧。",
+          "思考题：",
+          "（1）engine.openpose读取程序配置，指定BODY_25模型和网络输入尺寸，经subprocess调用OpenPoseDemo.exe。原生Caffe网络先预测25个部位热图及PAF关联场，再把关键点组装成多人骨架，导出rendered图片、每帧关键点JSON和视频；openpose.log含成功结束记录。原生文件参数采用相对英文路径，以兼容旧版OpenCV读取。",
+          "（2）同一person-2输入下，AlphaPose输出4个人物框和每人17点，OpenPose高度160输出3组BODY_25骨架。站立人物有24个点的分数大于0.15；其新增6个足部点分数约0.582至0.712。BODY_25的19/20/21是左大脚趾、小脚趾、脚跟，22/23/24为右侧对应点；另外包含颈部和髋中心。足部点补充朝向与接触位置，点数多不直接代表精度高，AlphaPose最右人物的跨人骨架同样是不理想结果。",
+          "（3）默认高度160漏掉画面最右侧被边界截断的人物；提高到320后恢复一组局部骨架，但仅9个点分数大于0.15，头部仍无有效定位。原因可能是分辨率不足和身体大部分不在画面内。下一次可使用更完整的人物输入，保持其他参数不变再测试分辨率；提高分辨率不能恢复图像外的信息，也不能保证所有部位都准确。",
+          "上机练习三  I3D 人体行为识别",
+          "运行记录：basketball：0.625秒，cuda:0；default：2.023秒，cuda:0；short1s：0.703秒，cuda:0",
+          "射箭、投篮及自行截取的1秒投篮片段的动作预测结果对照。",
+          "思考题：",
+          "（1）engine.i3d读取视频前10秒，缩放和中心裁剪，归一化RGB并重排成N,C,T,H,W；取三个64帧窗口，短片重复末帧，Inception-I3D输出Kinetics-400分数，汇总并保存前五类、分类图和视频。",
+          "（2）射箭：archery=1.000000，throwing axe=1.64×10^-9；投篮：shooting basketball=0.691193，dodgeball=0.143361，前两名差0.547832。模型对投篮有一定歧义，两类均有举臂、抛掷动作。自行从投篮样例截取首1秒（30帧）后，第一名0.750931，第二名dribbling basketball=0.217471；首名稳定、次名变化。该素材是原样例派生片段，不是另行实拍。",
+          "（3）投篮次名dodgeball不符合场景，是本次不理想候选；可能受动作相似、局部时间窗及背景影响。下次用完整单一动作并减少背景干扰。RGB分支不会逐人分类，也不能定位动作起止时间；400类外动作仍会被强制归类。softmax分数和少数样例的一致性都不等于测试集准确率。",
+          "上机练习四  Farneback 稠密光流",
+          "运行记录：default：55.723秒，CPU；winsize21：61.158秒，CPU",
+          "同一视频、同一时刻的光流结果，仅将winsize由15改为21。",
+          "思考题：",
+          "（1）engine.optical_flow逐帧转灰度，对相邻帧调用calcOpticalFlowFarneback(prev,gray,None,.5,3,15,3,5,1.2,0)，将向量转为幅度和角度，经HSV编码保存视频及motion.csv。795帧输入得到794组相邻帧光流；第1帧只作前一帧，不能单独产生光流。",
+          "（2）仅winsize从15改为21，其余保持一致，原文件未改写（运行独立函数副本）。完整样例mean_magnitude均值0.300681→0.318965 px/帧，两组逐帧均值绝对差的均值0.024002。CSV frame=201时均值0.559951→0.653794，最大值20.7410→16.8075；同一时刻大窗口颜色区域更平滑，但轮廓扩展、相邻小目标更容易混合。",
+          "（3）细边缘、快速移动和遮挡位置仍有块状伪影；大窗口不保证每一帧幅度更小。快速运动可能超出局部匹配范围，光照改变也会破坏亮度一致性；下一次分别测试金字塔层数和光照稳定片段。相机运动同样产生全局光流。HSV亮度逐帧归一化，因此不能跨帧直接比较亮度，更不能在无标定时把像素位移换算为物理速度。",
+          "上机练习五 卡尔曼滤波与R对比",
+          "运行记录：default：52.471秒，CPU；R4：3.546秒，CPU",
+          "固定随机种子42，CV模型原始R与R乘以4的结果对照；全部十个示例的运行记录见正文。",
+          "思考题：",
+          "（1）engine.kalman_notebooks逐单元运行balzer82/Kalman示例：初始化x、P、F、H、Q、R，预测状态和协方差，再由测量残差协方差计算卡尔曼增益K，随后校正状态与协方差。各例的状态空间不同，不能把CV定义套用给所有模型。",
+          "（2）全部10个Notebook执行成功，共83张图。固定np.random.seed(42)，CV中ra=10²，原R=diag(100,100)；对比仅在定义后R=R*4，得到diag(400,400)。已保存两组完整执行文件和7张CV图。增大R降低测量权重，使估计较少追随波动、收敛可能变慢；增大Q通常提高对模型偏差的容忍度、加快对新测量的响应。",
+          "（3）前期估计依赖初始P及运动模型，急转向或加速时CV会偏离真实动态，单纯增大R可能加重滞后。下一次对相同随机测量分别测试Q或CA模型。运行中对旧日期函数、索引、NumPy标量和Matplotlib quiver的matrix输入做兼容处理，未改变原滤波方程。原作者数据与模拟测量均保留。",
+          "上机练习六 人体关节点卡尔曼跟踪",
+          "运行记录：default：2.681秒，CPU",
+          "原始关节点与卡尔曼滤波后关节点的同期对照，正文记录平滑与滞后的具体数据。",
+          "思考题：",
+          "（1）engine.joint_kalman读取205帧视频及配套真实OpenPose测量（BODY_25已映射COCO-17），选择一个目标，每个关节调用原项目KF2d.process。状态[x,vx,y,vy]、dt=1帧、Q=0.9I、R=diag(100,100)，保存左右对比视频和3485行关节数据。该入口不保证多人身份持续一致。",
+          "（2）左腕joint=9，在相邻两帧都可见的162对中，平均步长原始8.057 px、滤波4.509 px；较慢的119至133帧区间为4.661→2.047 px/帧，体现平滑，但这不是有真值的误差评估。第151帧原始(581.069,236.219)，滤波(587,223)，较150帧的快速变化未立即跟上，存在约14.5 px偏离。",
+          "（3）第118帧左腕缺失（置信度0，原始坐标0,0），滤波仍给出(645,258)，不能把这段与0坐标的距离算成定位误差。原KF2d短时缺失时用上一状态位置代替测量，连续5次缺失后重置，速度过大也触发重置。快速手腕与遮挡时偏差更突出；下一次改进测量质量、目标关联并分别调整Q/R，平滑无法修复错误身份或错误骨架。",
+          "上机练习七  YOLOv5与Deep SORT",
+          "运行记录：default：26.357秒，cuda:0",
+          "完整视频的YOLOv5检测和Deep SORT轨迹编号结果，正文记录ID保持的帧区间。",
+          "思考题：",
+          "（1）engine.tracking逐帧调用person_boxes检测行人，将角点转成[x,y,w,h]；DeepSort.update_tracks结合卡尔曼运动预测和MobileNetV2外观特征关联，确认且本帧匹配的轨迹才写入CSV。参数max_age=30、n_init=3，YOLO置信度0.3、NMS IoU=0.45。",
+          "（2）完整795帧，4597条跟踪记录，出现31个不同已输出ID。ID40在533至761帧连续输出229帧，作为本次编号保持的具体区间；ID4在165至372帧也连续出现。CSV首次输出在第2帧，与新轨迹需3次确认一致。编号连续只能说明算法关联连续，不能证明全段绝无错误关联；是否ID切换仍需逐人核对。",
+          "（3）起始0至1帧可有检测但无编号，属于尚未确认；遮挡导致检测缺失时，本程序不绘制未匹配轨迹，即使内部保留预测。漏检是本帧没得到检测框，ID切换是同一真实人物被分配不同轨迹号。离开画面再进入可能超过max_age或外观不匹配，不能保证原ID。下一次结合交叉片段检查关联并调整保留窗口；31个ID不能当作真实人数，更不能说明真实身份。"
+        ]
+      }
+    ],
+    "task": "assets/references/计算机视觉上机 7.pdf"
+  }
+]

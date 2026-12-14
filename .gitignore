@@ -1,0 +1,12 @@
+# Local previews and verification output; the site's assets remain tracked.
+/*.png
+/验证结果.txt
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.openai/
+dist/

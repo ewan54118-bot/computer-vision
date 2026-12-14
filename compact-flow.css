@@ -1,0 +1,48 @@
+/* Content determines card heights; later cards fill the shorter column. */
+.compact-pack{--compact-gap:12px;grid-auto-rows:1px;grid-auto-flow:row dense;row-gap:0;align-items:start}
+.compact-pack>*{align-self:start;min-width:0;margin-block:0}
+
+/* Break the former two tall columns into coherent, independently flowing cards. */
+.studio-explain-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px;align-items:start;background:var(--bg)}
+.studio-explain-grid.compact-pack{row-gap:0;padding-bottom:0}
+.studio-explain-grid>.studio-reason,.studio-explain-grid>.studio-diagram,.studio-explain-grid>.teaching-numeric{padding:13px 14px;margin:0;border:1px solid var(--line);border-radius:8px;background:var(--panel);min-width:0;width:100%}
+.studio-explain-grid>.studio-diagram{justify-content:flex-start;align-self:start}
+.studio-explain-grid .teaching-look{margin:10px 0 0;padding:10px 11px;background:var(--bg)}
+.studio-explain-grid .teaching-goal{margin:9px 0;padding:10px 12px;line-height:1.85}
+.studio-explain-grid .teaching-stage-body{line-height:1.85}
+.studio-explain-grid .teaching-list-title{margin:0 0 6px}
+.studio-explain-grid .teaching-step-list{margin:0;padding-left:23px}
+.studio-explain-grid .teaching-step-list li{margin:5px 0;line-height:1.85}
+.studio-explain-grid .teaching-step-list li:last-child{margin-bottom:0}
+.studio-explain-grid .studio-formula{margin:0 0 9px}
+.studio-explain-grid .studio-param-note{margin:0}
+.studio-explain-grid>.teaching-reference{padding:0;overflow:hidden}
+.studio-explain-grid .teaching-symbols{border:0;margin:0;border-radius:0}
+.studio-explain-grid .studio-live-values{margin:0 0 10px}
+.studio-explain-grid .studio-limit{padding-top:0;border:0}
+.studio-explain-grid .source-link{margin-top:7px;padding:5px 0 0}
+.studio-explanation>.teaching-implementation{width:calc(100% - 24px);margin:0 12px 12px}
+
+/* Supporting prose also follows the results at its natural height. */
+.bench-center>.theory .panel-body{display:block}
+.bench-center>.theory .theory-col{padding:12px 14px}
+.bench-center>.theory .theory-col+.theory-col{border-left:0;border-top:1px solid var(--line)}
+.bench-center>.theory .panel-body>.innovation-note{margin:0;padding:12px 14px;border-top:1px solid var(--line)}
+.lesson-explanations{display:flex;flex-direction:column;gap:12px}
+.lesson-explanations>div{padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.lesson-explanations h2{margin:4px 0 5px}
+.lesson-explanations p{margin:0}
+.ar-document-related,.ar-origin-note{margin-top:12px}
+.algorithm-entry,.knowledge-entry,.practical-entry,.innovation{gap:12px}
+
+@media(max-width:1100px){
+ .studio-explain-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .studio-explain-grid{gap:10px;padding:10px}
+ .studio-explain-grid>.studio-reason,.studio-explain-grid>.studio-diagram,.studio-explain-grid>.teaching-numeric{padding:12px}
+ .studio-explain-grid>.teaching-reference{padding:0}
+ .studio-explanation>.teaching-implementation{width:calc(100% - 20px);margin:0 10px 10px}
+ .lesson-explanations{gap:10px}
+ .lesson-explanations>div{padding:11px 12px}
+}

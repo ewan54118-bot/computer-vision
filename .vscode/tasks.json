@@ -1,0 +1,4 @@
+{
+  "version": "2.0.0",
+  "tasks": [{"label": "VISION LAB: 启动本地网站", "type": "shell", "command": "powershell.exe", "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/start.ps1"], "isBackground": true, "problemMatcher": [], "presentation": {"reveal": "always", "panel": "dedicated"}}]
+}

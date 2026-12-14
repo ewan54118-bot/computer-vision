@@ -1,0 +1,176 @@
+{
+  "sources": [
+    {
+      "source": "C:\\Users\\张耀元\\Desktop\\文件\\计算机视觉\\上机七\\上机七.docx",
+      "project": "assets/references/上机七.docx",
+      "sha256": "89081b445ce91d36f285a496e0b70300d3464a4ab3b6ff993ae6add4ec4484bb"
+    },
+    {
+      "source": "C:\\Users\\张耀元\\Desktop\\文件\\计算机视觉\\上机七\\计算机视觉上机 7.pdf",
+      "project": "assets/references/计算机视觉上机 7.pdf",
+      "sha256": "a24c0774b7178700956fccbf2a0d79fa0e09dfafcfdb180b19dcdcf8c17d01e9"
+    }
+  ],
+  "images": [
+    {
+      "id": 0,
+      "original": "word/media/image1.png",
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "id": 1,
+      "original": "word/media/image2.png",
+      "size": [
+        480,
+        640
+      ]
+    },
+    {
+      "id": 2,
+      "original": "word/media/image3.png",
+      "size": [
+        843,
+        217
+      ]
+    },
+    {
+      "id": 3,
+      "original": "word/media/image4.png",
+      "size": [
+        480,
+        640
+      ]
+    },
+    {
+      "id": 4,
+      "original": "word/media/image5.png",
+      "size": [
+        480,
+        640
+      ]
+    },
+    {
+      "id": 5,
+      "original": "word/media/image6.png",
+      "size": [
+        942,
+        250
+      ]
+    },
+    {
+      "id": 6,
+      "original": "word/media/image7.jpg",
+      "size": [
+        320,
+        240
+      ]
+    },
+    {
+      "id": 7,
+      "original": "word/media/image8.jpg",
+      "size": [
+        320,
+        240
+      ]
+    },
+    {
+      "id": 8,
+      "original": "word/media/image9.png",
+      "size": [
+        918,
+        238
+      ]
+    },
+    {
+      "id": 9,
+      "original": "word/media/image13.png",
+      "size": [
+        1594,
+        1579
+      ]
+    },
+    {
+      "id": 10,
+      "original": "word/media/image14.png",
+      "size": [
+        1594,
+        1579
+      ]
+    },
+    {
+      "id": 11,
+      "original": "word/media/image15.png",
+      "size": [
+        861,
+        238
+      ]
+    },
+    {
+      "id": 12,
+      "original": "word/media/image16.jpg",
+      "size": [
+        2560,
+        720
+      ]
+    },
+    {
+      "id": 13,
+      "original": "word/media/image17.png",
+      "size": [
+        921,
+        240
+      ]
+    },
+    {
+      "id": 14,
+      "original": "word/media/image18.jpg",
+      "size": [
+        768,
+        576
+      ]
+    },
+    {
+      "id": 15,
+      "original": "word/media/image19.jpg",
+      "size": [
+        768,
+        576
+      ]
+    },
+    {
+      "id": 16,
+      "original": "word/media/image20.png",
+      "size": [
+        873,
+        235
+      ]
+    },
+    {
+      "id": 17,
+      "original": "word/media/image10.jpg",
+      "size": [
+        768,
+        576
+      ]
+    },
+    {
+      "id": 18,
+      "original": "word/media/image12.png",
+      "size": [
+        894,
+        235
+      ]
+    },
+    {
+      "id": 19,
+      "original": "word/media/image11.jpg",
+      "size": [
+        768,
+        576
+      ]
+    }
+  ]
+}

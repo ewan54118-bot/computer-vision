@@ -1,0 +1,14 @@
+{
+  "name": "vision-lab-course-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local interactive computer vision course laboratory",
+  "scripts": {
+    "dev": "node server.cjs --open",
+    "start": "node server.cjs",
+    "check": "node --check js/photo-inference.js && node --check js/studio-algorithms.js && node --check js/studio-worker.js && node --check js/studio-data.js && node --check js/studio-models.js && node --check js/studio-teaching-data.js && node --check js/studio-teaching-more.js && node --check js/studio-teaching.js && node --check js/algorithm-studio.js && node --check js/app.js && node --check js/algorithms.js && node --check js/course.js && node --check js/worker.js && node --check js/knowledge-data.js && node --check js/knowledge-demos.js && node --check js/knowledge.js && node --check js/knowledge-depth.js && node --check js/knowledge-layout.js && node --check js/hands-on.js && node --check js/lab7-data.js && node --check js/lab7.js && node --check js/practicals-manifest.js && node --check js/practicals-data.js && node --check js/practicals.js && node --check js/layout.js && node --check js/archive-data.js && node --check js/archives.js && node --check js/i18n-en-evidence.js && node --check js/i18n-en-extra.js && node --check js/i18n-en-labels.js && node --check js/i18n-en-lessons-more.js && node --check js/i18n-en-lessons-time.js && node --check js/i18n-en-lessons.js && node --check js/i18n-en-modules.js && node --check js/i18n-en-practicals.js && node --check js/i18n-en-records.js && node --check js/i18n-en-ui.js && node --check js/preferences-bootstrap.js && node --check js/preferences.js && node --check js/theme-palette.js && node --check js/i18n-en-messages.js && node scripts/check.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

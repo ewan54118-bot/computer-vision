@@ -1,0 +1,246 @@
+四个目标检测项目 GitHub 代码修改对照说明
+逐项明细版：文件路径、代码行号、修改前后与新增文件
+对照范围与说明
+本说明以固定 GitHub commit 对应的原始副本作为“修改前”，以发的参考代码文件作为“修改后”。重点记录实际改动的源文件、关键代码行、课程新增代码文件。权重、数据集、推理图片和 checkpoint 属于运行材料，不作为算法源码修改。
+项目
+GitHub 原仓库
+归档目录
+Faster R-CNN
+rbgirshick/py-faster-rcnn
+py-faster-rcnn-master
+Mask R-CNN
+akTwelve/Mask_RCNN
+Mask_RCNN-master
+YOLO v3
+ydixon/yolo_v3
+yolo_v3-master
+YOLO v1
+willjhliang/yolo
+05-YOLOv1
+1. Faster R-CNN
+原 GitHub 仓库是 Caffe 项目。归档保留原有 Caffe 文件，没有将其替换成 PyTorch 版本；新增的 PyTorch 教学实现位于 course_support/，属于独立教学迁移版。
+新增文件与材料
+新增路径
+类型
+具体内容
+course_support/fasterrcnn_course.py
+新增代码文件
+MiniCoco 数据集读取；COCO bbox 转换；本地官方权重推理；一 batch 训练；checkpoint 保存和重载。
+course_support/requirements.txt
+新增依赖文件
+声明 PyTorch、torchvision 等教学环境依赖。
+course_support/data/README_教师提交版.txt
+新增教学数据目录
+完整 Mini COCO 图片和 COCO JSON 标注不随教师提交版提供；运行时由教师或学生自行准备，并通过 --images、--ann 参数传入。
+course_support/weights/fasterrcnn_resnet50_fpn_coco-258fb6c6.pth
+预训练权重文件
+torchvision Faster R-CNN ResNet50-FPN 官方 COCO 权重；不是源码文件。
+课程训练 checkpoint（不随教师提交版提供）
+训练产物
+一 batch 训练后保存的 checkpoint；不是源码文件。
+Mini COCO 数据读取代码
+文件：course_support/fasterrcnn_course.py；新增类 MiniCoco，原材料定位为第 13—30 行。GitHub 原仓库没有该文件。
+13: class MiniCoco(Dataset):14:     def __init__(self, images, ann, limit):15:         data=json.loads(Path(ann).read_text(encoding="utf8")); self.root=Path(images)16:         grouped={image["id"]:[] for image in data["images"]}17:         for item in data["annotations"]:18:             if not item.get("iscrowd", 0): grouped.setdefault(item["image_id"], []).append(item)19:         self.items=[(image, grouped.get(image["id"], [])) for image in data["images"][:limit]]20:     def __len__(self): return len(self.items)21:     def __getitem__(self, index):22:         image, annotations=self.items[index]; pil=Image.open(self.root/image["file_name"]).convert("RGB"); w,h=pil.size23:         boxes=[]; labels=[]24:         for item in annotations:25:             x,y,bw,bh=item["bbox"]; x1=max(0,x); y1=max(0,y); x2=min(w,x+bw); y2=min(h,y+bh)26:             if x2>x1 and y2>y1 and 0 < item["category_id"] < len(COCO): boxes.append([x1,y1,x2,y2]); labels.append(item["category_id"])27:         target={"boxes":torch.tensor(boxes,dtype=torch.float32).reshape(-1,4), "labels":torch.tensor(labels,dtype=torch.int64), "image_id":torch.tensor([image["id"]])}28:         return to_tensor(pil),target,image["file_name"]29:30: def collate(batch): return tuple(zip(*batch))
+具体修改内容：读取 COCO JSON 的 images 和 annotations；按 image_id 汇总标注；跳过 iscrowd 标注；将 [x,y,w,h] 转成 [x1,y1,x2,y2] 并裁剪到图像边界；删除宽高非正的无效框；空图像保留 (0,4) 的 boxes，不人为制造伪框。
+官方权重加载函数
+文件：course_support/fasterrcnn_course.py；函数：model(pretrained, local_weights=None)。新增函数，原仓库不存在。
+def model(pretrained, local_weights=None):    net = fasterrcnn_resnet50_fpn(weights=None, weights_backbone=None)    if pretrained:        state = torch.load(local_weights, map_location="cpu")        net.load_state_dict(state)    return net
+作用：推理时从归档 course_support/weights 读取本地官方 COCO state_dict，不依赖 TORCH_HOME；训练验证分支使用随机初始化。注意：上传的旧对照稿同时把 MiniCoco 和 model() 都标为第 13 行，存在行号冲突，因此这里按函数名定位，不把第 13 行写成确定行号。最终行号需以交付脚本复核。
+一 batch 训练、保存和重载
+文件：course_support/fasterrcnn_course.py；train 分支，原材料记录约第 48—50 行。
+48  losses = net(images, targets)    total = sum(losses.values())    opt.zero_grad()    total.backward()    opt.step()    torch.save(net.state_dict(), args.out)49  fresh = model(False).to(dev)    fresh.load_state_dict(torch.load(args.out, map_location=dev))50  if __name__ == "__main__":        main()
+具体新增：汇总四项检测损失；反向传播并更新参数；保存 state_dict；重新构建模型并加载 checkpoint；比较训练模型与重载模型权重。实际验证记录中的重载最大差为 0。
+命令行入口与设备选择
+主入口参数位于原材料第 32—35 行附近：
+32  def main():33      ap.add_argument("--images", required=True)        ap.add_argument("--ann", required=True)        ap.add_argument("--out", default="course_checkpoint.pth")        ap.add_argument("--limit", type=int, default=2)        ap.add_argument("--threshold", type=float, default=0.7)        ap.add_argument("--mode", choices=["infer", "train"], required=True)34      ds = MiniCoco(args.images, args.ann, args.limit)        dl = DataLoader(ds, batch_size=1, shuffle=False, collate_fn=collate)        dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")35      net = model(pretrained=args.mode == "infer").to(dev)36      if args.mode == "infer":37          net.eval()        # 后续执行检测并保存图片、JSON
+其中 --mode=infer 走预训练权重推理；--mode=train 走随机初始化的一 batch 训练验证。--images 和 --ann 分别指定图片目录与 COCO JSON；--limit 控制参与演示的图片数量；--threshold 控制可视化检测分数阈值。
+本次 PyTorch 教学迁移版一 batch 记录：四项损失均非零，总损失约 6.4115；参数最大变化约 0.005644；checkpoint 重载后的权重最大差为 0。该结果只证明最小训练链路可执行。
+边界：这套代码验证的是 PyTorch 教学迁移版，不代表原 Caffe/pycaffe 项目已运行，也不代表模型收敛或已完成 mAP 评估。
+2. Mask R-CNN
+原文件修改清单
+文件路径
+定位位置
+修改内容
+mrcnn/model.py
+load_image_gt()，约第 1273 行
+np.bool 改为 np.bool_。
+mrcnn/model.py
+MaskRCNN.load_weights()，约第 2116—2120 行
+普通权重加载分支改用 Keras 公开 load_weights；exclude 分支保留原逻辑。
+mrcnn/utils.py
+约第 533、551、571、574 行；另有 resize()，约第 898 行
+np.bool 改为 np.bool_；resize() 中 bool mask 在高阶插值前转为 float32。
+samples/balloon/balloon.py
+np.bool 出现位置
+改为 np.bool_。
+samples/coco/coco.py
+np.bool 出现位置
+改为 np.bool_。
+samples/nucleus/nucleus.py
+np.bool 出现位置
+改为 np.bool_。
+NumPy 布尔类型兼容
+文件：mrcnn/model.py；函数：load_image_gt()；修改后第 1273 行。
+修改前：
+mask = mask.astype(np.bool)
+修改后：
+mask = mask.astype(np.bool_)
+修改原因：NumPy 1.24 删除 np.bool 别名，旧代码在数据增强后将 mask 转回布尔类型时会报错。修改仅替换类型别名，不改变 mask 的布尔语义。
+HDF5 官方权重加载分支
+文件：mrcnn/model.py；函数：MaskRCNN.load_weights()；原材料定位约第 2120 行。
+修改前（原版内部加载器）：
+if by_name:    hdf5_format.load_weights_from_hdf5_group_by_name(f, layers)else:    hdf5_format.load_weights_from_hdf5_group(f, layers)
+修改后（普通加载场景）：
+if not exclude:    self.keras_model.load_weights(filepath, by_name=by_name)    self.set_log_dir(filepath)    return# exclude 不为空时，继续执行后续原有 HDF5 分支
+修改原因：TensorFlow 2.10 下旧内部 HDF5 loader 可能不报错，但未将权重真正写入部分网络层，导致 conv1 等层仍为随机初始化。
+修改范围：仅在 exclude 为空的普通权重加载场景使用 Keras 公开 API；exclude 不为空时保留原有分支，避免未经验证地改变迁移训练行为。已通过 conv1 参数一致性和三张图片推理验证普通加载路径。
+Mask R-CNN：mask 缩放与新增文件
+bool mask 缩放数值修复
+补充兼容修改：另有修复记录列出 mrcnn/utils.py 中约第 533、551、571、574 行的 np.bool 也改为 np.bool_；这些位置属于布尔类型别名兼容，与下方 resize() 的 float32 插值修复是两项不同修改。
+文件：mrcnn/utils.py；函数：resize()；原材料将该处标注为约第 898 行。以下为函数体关键代码，代码片段行号按函数节选显示。
+修改前：
+def resize(image, output_shape, order=1, mode='constant', cval=0,           clip=True, preserve_range=False, anti_aliasing=False,           anti_aliasing_sigma=None):    if LooseVersion(skimage.__version__) >= LooseVersion("0.14"):        return skimage.transform.resize(            image, output_shape, order=order, mode=mode, cval=cval,            clip=clip, preserve_range=preserve_range,            anti_aliasing=anti_aliasing,            anti_aliasing_sigma=anti_aliasing_sigma)
+修改后新增的两行：
+if image.dtype == np.bool_ and order != 0:    image = image.astype(np.float32)
+修改原因：新版 scikit-image 不允许 bool 类型直接进行高阶插值。此前若简单转成 uint8 且 preserve_range=False，前景值 1 可能被归一化为约 1/255，后续 round 后 mini-mask 会全部变成 0。
+修改作用：在 resize 前转成 float32，保留 0/1 数值范围；后续调用方继续按原流程阈值化或转回布尔类型。
+新增课程辅助代码文件
+新增文件完整路径
+代码职责
+主要输出/验证内容
+course_support/run_inference.py
+建立 COCO inference 配置；调用原 Mask R-CNN 模型构建、load_weights() 和 detect()；读取项目 images。
+三张图片的检测框、类别、分数、实例 mask 可视化 JPG 和 JSON。
+course_support/run_shapes_training_validation.py
+生成 Shapes 小数据；检查原始 mask、bbox、mini-mask 和 DataGenerator batch；执行最小训练。
+训练日志、mask 流程报告、checkpoint 保存和重新加载验证。
+新增代码之外的运行材料
+mask_rcnn_coco.h5：官方 COCO 预训练权重，不是新增代码。
+Shapes：使用项目自带的合成图形数据进行最小训练闭环，不代表 COCO 完整训练。
+三图推理结果 JPG/JSON、Shapes checkpoint 和报告文件属于运行产物，不应列为 GitHub 源码修改。
+验证边界：已验证官方权重加载、三图实例分割、Shapes mask 数据流、最小训练和 checkpoint 重载；未完成完整 COCO 训练和独立 mAP 评估。
+3. YOLO v3
+PyTorch 2 的 torch._six 兼容修改
+文件：yolo_v3-master/dataset.py；导入区第 20—25 行。
+修改前：
+from torch._six import string_classes, int_classes
+修改后：
+try:    from torch._six import string_classes, int_classesexcept ModuleNotFoundError:    # torch._six was removed in PyTorch 2    string_classes = (str, bytes)    int_classes = int
+修改原因：torch._six 是旧版 PyTorch 的私有模块，在 PyTorch 2 中被移除；原导入会导致 dataset.py 无法导入。修改后保留原来对字符串和整数类型的判断。
+NumPy 类型与 CVAT 组合标签解析
+文件：dataset.py；函数：CVATDataset；原材料定位约第 255—260 行。
+修改前关键表达式：
+self.class2id[l['cls']]....astype(np.float)
+修改后关键表达式：
+self.class2id[l['cls'].split(',')[0].strip()]....astype(np.float64)
+具体改动：一是将已经从新版 NumPy 移除的 np.float 替换为 np.float64；二是对 CVAT XML 中的组合标签按逗号拆分并取第一个类别名称。例如 `x_wing,tie` 按本课程单类别标注规则映射为 `x_wing`。这不是多标签检测实现，不应理解为一个框同时保留两个类别。
+行号说明：原材料将该段定位为约第 258 行；修复记录中类别字典访问定位为第 255 行。这里按 CVATDataset 代码段定位，最终行号需对最终归档文件复核。
+本文件具体修改汇总
+位置
+修改前
+修改后
+作用
+dataset.py:20
+直接导入 torch._six
+try/except 回退到 str、bytes、int
+兼容 PyTorch 2。
+CVATDataset，约 255 行
+self.class2id[l['cls']]
+self.class2id[l['cls'].split(',')[0].strip()]
+读取课程 XML 组合标签。
+CVATDataset，约 257 行
+np.float
+np.float64
+兼容新版 NumPy。
+验证记录：dataset 模块导入成功；项目自带 CVAT 数据 36 张图片可读取。
+YOLO v3：检测层与设备迁移
+YOLO 检测层跟随输入张量设备
+文件：yolo_v3-master/yololayer.py；函数：YoloLayer.forward()；主要修改位于约第 37—102 行。
+修改前代表性代码：
+anchors_all = torch.FloatTensor(self.anchors_all) / stridepred_boxes = torch.FloatTensor(preds[..., :4].shape)obj_mask, noobj_mask = obj_mask.cuda(), noobj_mask.cuda()out = torch.cat((pred_boxes.cuda() * stride,                 preds_conf.cuda().unsqueeze(4),                 preds_cls.cuda()), 4)
+修改后代表性代码：
+device = x.deviceanchors_all = torch.as_tensor(    self.anchors_all, dtype=x.dtype, device=device) / stridepred_boxes = torch.empty_like(preds[..., :4])obj_mask, noobj_mask = obj_mask.to(device), noobj_mask.to(device)out = torch.cat((pred_boxes * stride,                 preds_conf.unsqueeze(4), preds_cls), 4)
+具体变化：临时张量按输入 x 的 device 和 dtype 创建；pred_boxes 使用 empty_like；训练 mask 和 target 使用 .to(device)；删除对预测张量的无条件 .cuda()。
+修改作用：同一份检测层代码可在 CPU 或 CUDA 设备上运行，避免 CPU 张量与 CUDA 张量混合运算。未修改三尺度检测头结构和损失公式。
+test.py、train.py、evaluate.py 设备修改
+文件：test.py、train.py、evaluate.py；修改点是推理 predict 函数和训练/评估中将输入送入模型的语句。现有记录没有保存这三个文件各自的精确行号，故按代码语句定位，不补造行号。
+修改前：
+imgs = sample['img'].cuda()inp, labels = inp.cuda(), labelsdet1, det2, det3 = net(sample['img'].cuda(), None)
+修改后：
+device = next(net.parameters()).deviceimgs = sample['img'].to(device)inp, labels = inp.to(device), labels.to(device)det1, det2, det3 = net(sample['img'].to(device), None)
+分别作用：test.py 推理图片迁移到模型设备；train.py 输入和标签都迁移到模型设备；evaluate.py 评估图片迁移到模型设备。这样不再要求代码必须调用 CUDA。
+YOLO v3：Letterbox 与新增课程脚本
+Letterbox 边界框同步变换
+文件：yolo_v3-master/transforms.py；类：IaaLetterbox；新增方法 _augment_bounding_boxes()，原材料定位约第 200—210 行。GitHub 原版只有图像增强流程，没有对应 bbox 回调。
+200  def _augment_bounding_boxes(self, bounding_boxes_on_images,                                  random_state, parents, hooks):201      result = []202      height, width = self.dim[1], self.dim[0]203      for bounding_boxes_on_image in bounding_boxes_on_images:204          resize_w, resize_h, x_pad, y_pad = self._compute_height_width_pad(205              bounding_boxes_on_image.shape, height, width)206          new_shape = (resize_h, resize_w) + bounding_boxes_on_image.shape[2:]207          shifted = bounding_boxes_on_image.on(new_shape).shift(208              x=x_pad, y=y_pad)209          shifted.shape = (height, width) + bounding_boxes_on_image.shape[2:]210          result.append(shifted)211      return result
+新增方法按图像相同的缩放比例调整 bbox，并叠加 x/y 补边偏移，最后设置为目标图像尺寸。修复原因是原流程只缩放/补边图像，边界框仍保留原图坐标，导致训练标签越界或落入错误网格。
+新增 course_support 辅助脚本
+新增文件
+主要新增代码/用途
+course_support/run_inference.py
+加载 YOLOv3 权重并调用原网络、后处理执行图片推理；输出检测图和 JSON；包含 Windows 中文路径图片读取兼容。
+course_support/run_dataset_train_one_batch.py
+读取教师或学生自行准备的 CVAT XML 数据，调用原数据集、模型和损失，执行真实一 batch 训练并保存 checkpoint；包含中文路径读取兼容。
+course_support/run_train_one_batch.py
+使用随机教学数据验证一 batch 前向、损失、反向传播、参数更新和 checkpoint 流程。
+辅助脚本路径与中文路径适配
+YOLO v3 课程辅助脚本通过 __file__ 定位项目根目录；图片、CVAT 图片目录和 XML 标注通过参数传入，不依赖固定盘符，可从其他目录运行。已提供的图片读取兼容代码如下（原记录指出用于 run_inference.py 与 run_dataset_train_one_batch.py）：
+def imread_unicode(path, flags=cv2.IMREAD_COLOR):    data = np.fromfile(str(path), dtype=np.uint8)    return cv2.imdecode(data, flags) if data.size else Nonecv2.imread = imread_unicode
+该部分属于课程辅助入口的路径与图像读取适配，不改变原网络结构、检测头和损失函数。
+验证记录：CPU 推理成功；CVAT 36 张图片可读取；一 batch 训练发生参数更新；checkpoint 保存并重新加载成功。完整训练和独立验证集 mAP 未完成。
+4. YOLO v1
+修改原文件 config.py
+文件：05-YOLOv1/config.py；Misc 配置区，原材料定位第 30—31 行。
+修改前：
+28  num_workers = 229  pin_memory = True30  device = 'cuda'31  enable_wandb = True32
+修改后：
+28  num_workers = 229  pin_memory = True30  device = 'cuda' if __import__('torch').cuda.is_available() else 'cpu'31  enable_wandb = False32
+第 30 行：由固定使用 cuda 改为检查 torch.cuda.is_available()，有 CUDA 时使用 GPU，否则使用 CPU。第 31 行：关闭 wandb 在线记录，避免课程运行必须配置外部在线服务。
+这两项是运行环境配置调整，不改变 YOLO v1 网络结构、数据集编码和损失函数。
+新增课程代码文件
+新增文件
+具体代码内容
+说明
+05-YOLOv1/demo_cpu.py
+读取项目现有 Shape 数据；构造模型并在 CPU 执行一次前向；计算一次 YoloLoss；将真实标注框画在图片上并保存。
+新增演示代码，不替换 model.py、dataset.py、run.py 或 evaluate.py。
+05-YOLOv1/README_课程运行说明.md
+说明项目目录、环境准备、CPU 演示入口、结果含义和未完成的验证边界。
+新增课程说明文件。
+05-YOLOv1/requirements.txt
+固定 PyTorch 2.2.2、torchvision 0.17.2、NumPy 1.26.4 等课程环境依赖。
+新增独立依赖入口。
+新增运行结果文件（不是源代码）
+demo_labelled.png：由 demo_cpu.py 生成的真实标签可视化图片，不是模型预测框。
+tests.py：项目原有测试入口，不属于新增文件。
+已验证：tests.py 通过；demo_cpu.py 在 CPU 上输出 input_shape=(3,448,448)、output_shape=(1,7,7,15)、loss=24.5618，并生成 demo_labelled.png。
+未验证：run.py 完整训练收敛、正式 checkpoint 重载和独立验证集 mAP。
+5. 验证范围和修改文件总表
+项目
+修改的原始代码文件
+新增代码文件
+Faster R-CNN
+未将 Caffe 原文件改造成 PyTorch；保留原 Caffe 项目。
+course_support/fasterrcnn_course.py；course_support/requirements.txt
+Mask R-CNN
+mrcnn/model.py；mrcnn/utils.py；samples/balloon/balloon.py；samples/coco/coco.py；samples/nucleus/nucleus.py
+course_support/run_inference.py；course_support/run_shapes_training_validation.py
+YOLO v3
+dataset.py；yololayer.py；test.py；train.py；evaluate.py；transforms.py
+course_support/run_inference.py；course_support/run_dataset_train_one_batch.py；course_support/run_train_one_batch.py
+YOLO v1
+config.py
+demo_cpu.py；README_课程运行说明.md；requirements.txt
+实际验证范围与结论
+项目
+已验证
+Faster R-CNN
+PyTorch 教学迁移版官方 COCO 权重推理；一 batch 训练；checkpoint 保存与重载。
+Mask R-CNN
+官方 COCO 权重加载；三图实例分割；Shapes mask 数据流；最小训练与 checkpoint 重载。
+YOLO v3
+CPU 推理；CVAT 36 张数据读取；一 batch 参数更新；checkpoint 保存与重载。
+YOLO v1
+tests.py；CPU 前向；Loss 计算；真实标签框可视化。
+参考代码限制：完整 COCO、CVAT 和 YOLO v1 训练数据不随源码归档提供；Faster R-CNN、YOLO v3 的训练入口需要先准备外部数据。官方推理权重按项目内相对路径读取，辅助脚本已通过实际归档路径复测。
+参考代码数据范围：完整 COCO、CVAT 和 YOLO v1 训练数据不随源码归档提供。YOLO v1 仅保留 CPU 演示所需的一个样本；Faster R-CNN 与 YOLO v3 的数据训练入口需要自行准备外部数据。官方推理权重保存在各项目约定的相对目录中。
